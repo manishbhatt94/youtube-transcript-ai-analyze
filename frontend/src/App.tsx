@@ -3,6 +3,7 @@ import type { ChangeEvent, FormEvent } from "react";
 import { uploadTranscript, type UploadResponse } from "./api";
 import { BackendStatus } from "./components/BackendStatus";
 import { TranscriptUpload } from "./components/TranscriptUpload";
+import { SummaryResult } from "./components/SummaryResult";
 
 type BackendStatus = "checking" | "connected" | "unavailable";
 
@@ -75,6 +76,7 @@ export function App() {
           onFileChange={handleFileChange}
           onSubmit={handleSubmit}
         />
+        {accepted && <SummaryResult summary={accepted.summary} usage={accepted.usage} />}
       </section>
     </main>
   );

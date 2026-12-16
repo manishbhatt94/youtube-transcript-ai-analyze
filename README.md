@@ -35,4 +35,8 @@ Open the URL shown by Vite, usually `http://localhost:5173`. The page should sho
 
 ## Current scope
 
-The app currently supports NoteGPT text transcripts without timestamps in `.txt` format, up to 256 KiB. Input normalization collapses line breaks and repeated whitespace so sentences split across transcript lines are sent as continuous text. LLM configuration, prompts, and generated results are deferred to the next sprint.
+The app currently supports NoteGPT text transcripts without timestamps in `.txt` format, up to 256 KiB. Input normalization collapses line breaks and repeated whitespace so sentences split across transcript lines are sent as continuous text. Sprint 3 adds a summary call through the pinned free OpenRouter model configured in `backend/.env`.
+
+## OpenRouter configuration
+
+Copy `backend/.env.example` to `backend/.env`, add your OpenRouter key, and keep the model set to a model ID ending in `:free`. Never commit `backend/.env` or expose the key to the frontend.

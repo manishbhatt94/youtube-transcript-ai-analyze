@@ -1,10 +1,12 @@
 const API_BASE_URL = "http://localhost:8000";
 
 export type UploadResponse = {
-  status: "accepted";
+  status: "completed";
   filename: string;
   character_count: number;
   word_count: number;
+  summary: string;
+  usage: { input_tokens: number; output_tokens: number; total_tokens: number } | null;
 };
 
 export async function uploadTranscript(file: File): Promise<UploadResponse> {

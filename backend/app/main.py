@@ -1,6 +1,8 @@
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.services.llm import LLMConfigurationError, LLMRequestError, generate_summary
+
 app = FastAPI(title="Transcript Learning Assistant API")
 
 app.add_middleware(
@@ -44,9 +46,18 @@ async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
     if not normalized_transcript:
         raise HTTPException(status_code=400, detail="The transcript contains no readable text.")
 
+    try:
+        summary, usage = generate_summary(normalized_transcript)
+    except LLMConfigurationError as exc:
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+    except LLMRequestError as exc:
+        raise HTTPException(status_code=502, detail=str(exc)) from exc
+
     return {
-        "status": "accepted",
+        "status": "completed",
         "filename": filename,
         "character_count": len(normalized_transcript),
         "word_count": len(normalized_transcript.split()),
+        "summary": summary,
+        "usage": usage,
     }
