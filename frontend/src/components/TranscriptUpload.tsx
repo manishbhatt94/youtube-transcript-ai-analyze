@@ -38,10 +38,15 @@ export function TranscriptUpload({
       <button type="submit" disabled={!selectedFile || isSubmitting}>
         {isSubmitting ? "Checking transcript…" : "Submit transcript"}
       </button>
-      {error && <p className="form-message error" role="alert">{error}</p>}
+      {error && (
+        <p className="form-message error" role="alert">
+          {error}
+        </p>
+      )}
       {accepted && (
         <p className="form-message success" role="status">
-          Transcript accepted ({accepted.word_count.toLocaleString()} words after normalization).
+          Transcript accepted ({accepted.word_count.toLocaleString()} words after
+          normalization).
         </p>
       )}
     </form>

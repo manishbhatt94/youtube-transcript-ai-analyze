@@ -18,7 +18,9 @@ export async function uploadTranscript(file: File): Promise<UploadResponse> {
   });
 
   if (!response.ok) {
-    const body = (await response.json().catch(() => null)) as { detail?: string } | null;
+    const body = (await response.json().catch(() => null)) as {
+      detail?: string;
+    } | null;
     throw new Error(body?.detail ?? "The transcript could not be uploaded.");
   }
 

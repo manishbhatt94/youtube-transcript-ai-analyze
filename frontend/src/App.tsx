@@ -64,8 +64,8 @@ export function App() {
         <p className="eyebrow">AI learning project</p>
         <h1 id="app-title">Transcript Learning Assistant</h1>
         <p className="intro">
-          Turn an English video transcript into a summary, actionable items, and
-          a short quiz.
+          Turn an English video transcript into a summary, actionable items, and a short
+          quiz.
         </p>
         <BackendStatus status={backendStatus} />
         <TranscriptUpload
@@ -76,7 +76,9 @@ export function App() {
           onFileChange={handleFileChange}
           onSubmit={handleSubmit}
         />
-        {accepted && <SummaryResult summary={accepted.summary} usage={accepted.usage} />}
+        {accepted && (
+          <SummaryResult summary={accepted.summary} usage={accepted.usage} />
+        )}
       </section>
     </main>
   );
