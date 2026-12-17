@@ -1,4 +1,4 @@
-import { startTransition, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
 import { uploadTranscript, type UploadResponse } from "./api";
 import { BackendStatus } from "./components/BackendStatus";
@@ -51,9 +51,7 @@ export function App() {
     setAccepted(null);
     try {
       const result = await uploadTranscript(selectedFile);
-      startTransition(() => {
-        setAccepted(result);
-      });
+      setAccepted(result);
     } catch (uploadError) {
       setError(uploadError instanceof Error ? uploadError.message : "Upload failed.");
     } finally {

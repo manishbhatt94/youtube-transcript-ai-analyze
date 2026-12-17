@@ -11,6 +11,8 @@ from app.config import OPENROUTER_API_KEY, OPENROUTER_BASE_URL, OPENROUTER_MODEL
 from app.schemas import AnalysisResult
 
 logger = logging.getLogger("uvicorn.error")
+OPENROUTER_TIMEOUT_SECONDS = 90
+MAX_OUTPUT_TOKENS = 2200
 
 ANALYSIS_PROMPT = (Path(__file__).parents[1] / "prompts" / "analysis.txt").read_text(
     encoding="utf-8"
@@ -144,7 +146,7 @@ def generate_analysis(
     client = OpenAI(
         api_key=OPENROUTER_API_KEY,
         base_url=OPENROUTER_BASE_URL,
-        timeout=90.0,
+        timeout=float(OPENROUTER_TIMEOUT_SECONDS),
         max_retries=0,
         default_headers={
             "HTTP-Referer": "http://localhost:5173",
@@ -153,10 +155,12 @@ def generate_analysis(
     )
 
     logger.info(
-        "Starting OpenRouter analysis request: model=%s transcript_characters=%d transcript_words=%d timeout_seconds=90 max_output_tokens=2200",
+        "Starting OpenRouter analysis request: model=%s transcript_characters=%d transcript_words=%d timeout_seconds=%d max_output_tokens=%d",
         OPENROUTER_MODEL,
         len(transcript),
         len(transcript.split()),
+        OPENROUTER_TIMEOUT_SECONDS,
+        MAX_OUTPUT_TOKENS,
     )
 
     request_started_at = time.perf_counter()
@@ -171,7 +175,7 @@ def generate_analysis(
                 },
             ],
             temperature=0.2,
-            max_tokens=2200,
+            max_tokens=MAX_OUTPUT_TOKENS,
         )
     except APITimeoutError as exc:
         elapsed_ms = round((time.perf_counter() - request_started_at) * 1000)
@@ -225,13 +229,20 @@ def generate_analysis(
         raise LLMRequestError("OpenRouter returned an empty analysis.")
 
     if finish_reason == "length":
+        # The API call succeeded, but the model stopped before completing our JSON contract.
         logger.warning(
-            "OpenRouter analysis reached its output token limit: model=%s request_id=%s",
+            "OpenRouter returned an incomplete analysis at its output token limit: "
+            "model=%s completion_id=%s duration_ms=%d finish_reason=%s "
+            "output_tokens=%s max_output_tokens=%d",
             OPENROUTER_MODEL,
-            getattr(response, "_request_id", None),
+            response.id,
+            request_duration_ms,
+            finish_reason,
+            response.usage.completion_tokens if response.usage else None,
+            MAX_OUTPUT_TOKENS,
         )
         raise LLMRequestError(
-            "The model response was cut off at its output limit. Please try again."
+            "The model response hit its output limit before it could finish. Please try again."
         )
 
     try:
