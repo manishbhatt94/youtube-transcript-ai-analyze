@@ -1,8 +1,10 @@
 # Transcript Learning Assistant
 
-This repository contains the two-day AI engineering learning project described in [PRODUCT-PLAN-2-DAY-MVP.md](PRODUCT-PLAN-2-DAY-MVP.md).
+This repository contains a small, local AI engineering learning project described in [PRODUCT-PLAN-2-DAY-MVP.md](PRODUCT-PLAN-2-DAY-MVP.md).
 
-The app accepts a `.txt` transcript, validates and normalizes it, then returns a grounded summary, action items, and a validated five-question quiz from the configured LLM.
+The React app accepts one English `.txt` transcript, validates and normalizes it, then asks a configured free OpenRouter model for three outputs: a grounded summary, relevant action items, and a validated five-question quiz. The backend parses and validates the model response before the frontend displays it.
+
+This is a transcript-first MVP. YouTube URL ingestion, audio transcription, accounts, saved history, background jobs, streaming, and deployment are deliberately outside the current scope.
 
 ## Prerequisites
 
@@ -19,6 +21,9 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python -m uvicorn app.main:app --reload --port 8000
+
+# Or, running with log_level of DEBUG:
+python -m uvicorn app.main:app --reload --port 8000 --log-level debug
 ```
 
 ## Run the frontend
@@ -32,6 +37,12 @@ npm run dev
 ```
 
 Open the URL shown by Vite, usually `http://localhost:5173`. The page should show “Local backend connected” when the FastAPI process is running.
+
+## Getting a demo transcript
+
+The transcript used while developing this project was obtained in an incognito browser window from [NoteGPT's YouTube transcript generator](https://notegpt.io/youtube-transcript-generator). Download the **text without timestamps** variant and save it as a `.txt` file before uploading it.
+
+The app does not fetch YouTube URLs itself. NoteGPT is only a convenient manual source for learning and testing; follow the applicable rights and terms for any transcript you use.
 
 ## Linting and formatting
 
@@ -48,8 +59,40 @@ From `frontend/`, use `npm run lint`, `npm run lint:fix`, `npm run format`, or
 
 ## Current scope
 
-The app currently supports NoteGPT text transcripts without timestamps in `.txt` format, up to 256 KiB. Input normalization collapses line breaks and repeated whitespace so sentences split across transcript lines are sent as continuous text. Sprint 3 adds a summary call through the pinned free OpenRouter model configured in `backend/.env`.
+The app currently supports NoteGPT text transcripts without timestamps in `.txt` format, up to 256 KiB. Input normalization collapses line breaks and repeated whitespace so sentences split across transcript lines are sent as continuous text. Speaker labels, when present, are retained as source text.
+
+On success, the frontend shows:
+
+- A concise summary.
+- Relevant actionable items, or an indication that none were identified.
+- Exactly five quiz questions. Answers remain hidden until requested.
+- Copy controls for the generated sections.
+
+The request is synchronous: the browser waits while FastAPI calls OpenRouter and validates the response. Free models can be slow, temporarily rate limited, unavailable, or disconnect during a request. The configured 90-second SDK timeout controls network inactivity; it is not a guaranteed total end-to-end response deadline. The interface reports failures and allows the user to retry.
 
 ## OpenRouter configuration
 
 Copy `backend/.env.example` to `backend/.env`, add your OpenRouter key, and keep the model set to a model ID ending in `:free`. Never commit `backend/.env` or expose the key to the frontend.
+
+The current example model is `nvidia/nemotron-3-ultra-550b-a55b:free`. Free-model availability, rate limits, latency, and output quality are controlled by OpenRouter and its upstream providers, so another free model may be needed later. A successful response includes model usage when the provider reports it; the backend also logs request duration and diagnostic details at the configured log level.
+
+If a request fails:
+
+- A validation error usually means the selected file is not a readable UTF-8 `.txt` file or exceeds 256 KiB.
+- A 429 response means the selected free model or provider is rate limited.
+- A connection or timeout error means the provider could not complete the network exchange.
+- An output-limit or invalid-analysis error means the model did not return a complete response matching the required JSON shape.
+
+The browser receives a short, user-safe message. Detailed provider diagnostics and raw model output are intended for local debugging logs, not for the UI.
+
+## MVP verification checklist
+
+1. Start the backend and frontend using the commands above.
+2. Confirm the health indicator reports that the local backend is connected.
+3. Upload a valid NoteGPT `.txt` transcript and generate an analysis.
+4. Confirm the summary, action items, and exactly five quiz questions appear.
+5. Reveal quiz answers and try the copy controls.
+6. Try an unsupported extension, an empty file, and an oversized file.
+7. If the provider fails or is rate limited, confirm the UI shows a retryable error without exposing the API key or a Python traceback.
+
+This checklist is a focused manual review for the learning MVP; it is not a promise of provider availability or response time.
