@@ -32,12 +32,19 @@ export function TranscriptUpload({
         type="file"
         accept=".txt,text/plain"
         aria-describedby="transcript-help"
+        disabled={isSubmitting}
         onChange={onFileChange}
       />
       {selectedFile && <p className="file-name">Selected: {selectedFile.name}</p>}
       <button type="submit" disabled={!selectedFile || isSubmitting}>
-        {isSubmitting ? "Checking transcript…" : "Submit transcript"}
+        {isSubmitting && <span className="button-spinner" aria-hidden="true" />}
+        {isSubmitting ? "Analyzing transcript…" : "Generate learning materials"}
       </button>
+      {isSubmitting && (
+        <p className="form-message loading" role="status" aria-live="polite">
+          Analysis can take up to 90 seconds while the model processes the transcript.
+        </p>
+      )}
       {error && (
         <p className="form-message error" role="alert">
           {error}

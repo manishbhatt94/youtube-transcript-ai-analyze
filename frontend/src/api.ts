@@ -14,16 +14,24 @@ export type UploadResponse = {
 export async function uploadTranscript(file: File): Promise<UploadResponse> {
   const formData = new FormData();
   formData.append("file", file);
-  const response = await fetch(`${API_BASE_URL}/api/analyze`, {
-    method: "POST",
-    body: formData,
-  });
+  let response: Response;
+  try {
+    response = await fetch(`${API_BASE_URL}/api/analyze`, {
+      method: "POST",
+      body: formData,
+    });
+  } catch {
+    throw new Error("Could not reach the backend. Check that FastAPI is running.");
+  }
 
   if (!response.ok) {
     const body = (await response.json().catch(() => null)) as {
       detail?: string;
     } | null;
-    throw new Error(body?.detail ?? "The transcript could not be uploaded.");
+    if (response.status >= 500) {
+      throw new Error(body?.detail ?? "Analysis failed. Please try again.");
+    }
+    throw new Error(body?.detail ?? "The transcript could not be processed.");
   }
 
   return (await response.json()) as UploadResponse;

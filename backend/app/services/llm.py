@@ -1,5 +1,6 @@
 import json
 import logging
+import time
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -24,7 +25,7 @@ class LLMRequestError(RuntimeError):
     """The OpenRouter request could not produce a valid analysis."""
 
 
-def _log_openai_exception(exc: Exception) -> None:
+def _log_openai_exception(exc: Exception, duration_ms: int) -> None:
     """Log useful SDK failure details without request headers or transcript data."""
     request = getattr(exc, "request", None)
     request_url = getattr(request, "url", None)
@@ -62,10 +63,11 @@ def _log_openai_exception(exc: Exception) -> None:
         metadata = {}
 
     logger.debug(
-        "OpenRouter SDK exception details: model=%s exception_type=%s message=%s "
+        "OpenRouter SDK exception details: model=%s duration_ms=%d exception_type=%s message=%s "
         "status_code=%s request_id=%s method=%s url=%s provider_name=%s "
         "provider_id=%s limit_source=%s response_headers=%s cause_type=%s cause=%s",
         OPENROUTER_MODEL,
+        duration_ms,
         type(exc).__name__,
         str(exc),
         getattr(exc, "status_code", None),
@@ -151,12 +153,13 @@ def generate_analysis(
     )
 
     logger.info(
-        "Starting OpenRouter analysis request: model=%s transcript_characters=%d transcript_words=%d",
+        "Starting OpenRouter analysis request: model=%s transcript_characters=%d transcript_words=%d timeout_seconds=90 max_output_tokens=2200",
         OPENROUTER_MODEL,
         len(transcript),
         len(transcript.split()),
     )
 
+    request_started_at = time.perf_counter()
     try:
         response = client.chat.completions.create(
             model=OPENROUTER_MODEL,
@@ -171,17 +174,20 @@ def generate_analysis(
             max_tokens=2200,
         )
     except APITimeoutError as exc:
-        _log_openai_exception(exc)
+        elapsed_ms = round((time.perf_counter() - request_started_at) * 1000)
+        _log_openai_exception(exc, elapsed_ms)
         logger.warning("OpenRouter analysis request timed out.")
         raise LLMRequestError("OpenRouter timed out. Please try again.") from exc
     except APIConnectionError as exc:
-        _log_openai_exception(exc)
+        elapsed_ms = round((time.perf_counter() - request_started_at) * 1000)
+        _log_openai_exception(exc, elapsed_ms)
         logger.warning("Could not connect to OpenRouter.")
         raise LLMRequestError(
             "OpenRouter could not be reached. Please try again."
         ) from exc
     except APIStatusError as exc:
-        _log_openai_exception(exc)
+        elapsed_ms = round((time.perf_counter() - request_started_at) * 1000)
+        _log_openai_exception(exc, elapsed_ms)
         logger.warning("OpenRouter analysis request failed: status=%d", exc.status_code)
         if exc.status_code == 429:
             raise LLMRequestError(
@@ -198,12 +204,14 @@ def generate_analysis(
     choice = response.choices[0] if response.choices else None
     content = choice.message.content if choice else None
     finish_reason = choice.finish_reason if choice else None
+    request_duration_ms = round((time.perf_counter() - request_started_at) * 1000)
 
     logger.debug(
-        "OpenRouter raw analysis response: model=%s request_id=%s completion_id=%s finish_reason=%s content=%s",
+        "OpenRouter raw analysis response: model=%s request_id=%s completion_id=%s duration_ms=%d finish_reason=%s content=%s",
         OPENROUTER_MODEL,
         getattr(response, "_request_id", None),
         response.id,
+        request_duration_ms,
         finish_reason,
         content,
     )
@@ -249,11 +257,12 @@ def generate_analysis(
             "total_tokens": response.usage.total_tokens,
         }
     logger.info(
-        "OpenRouter analysis request succeeded: requested_model=%s returned_model=%s request_id=%s completion_id=%s finish_reason=%s usage=%s",
+        "OpenRouter analysis request succeeded: requested_model=%s returned_model=%s request_id=%s completion_id=%s duration_ms=%d finish_reason=%s usage=%s",
         OPENROUTER_MODEL,
         response.model,
         getattr(response, "_request_id", None),
         response.id,
+        request_duration_ms,
         finish_reason,
         usage,
     )

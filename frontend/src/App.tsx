@@ -1,9 +1,9 @@
-import { useEffect, useState } from "react";
+import { startTransition, useEffect, useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
 import { uploadTranscript, type UploadResponse } from "./api";
 import { BackendStatus } from "./components/BackendStatus";
 import { TranscriptUpload } from "./components/TranscriptUpload";
-import { SummaryResult } from "./components/SummaryResult";
+import { AnalysisResults } from "./components/AnalysisResults";
 
 type BackendStatus = "checking" | "connected" | "unavailable";
 
@@ -50,7 +50,10 @@ export function App() {
     setError(null);
     setAccepted(null);
     try {
-      setAccepted(await uploadTranscript(selectedFile));
+      const result = await uploadTranscript(selectedFile);
+      startTransition(() => {
+        setAccepted(result);
+      });
     } catch (uploadError) {
       setError(uploadError instanceof Error ? uploadError.message : "Upload failed.");
     } finally {
@@ -76,9 +79,7 @@ export function App() {
           onFileChange={handleFileChange}
           onSubmit={handleSubmit}
         />
-        {accepted && (
-          <SummaryResult summary={accepted.summary} usage={accepted.usage} />
-        )}
+        {accepted && <AnalysisResults result={accepted} />}
       </section>
     </main>
   );
