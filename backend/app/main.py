@@ -1,7 +1,7 @@
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.services.llm import LLMConfigurationError, LLMRequestError, generate_summary
+from app.services.llm import LLMConfigurationError, LLMRequestError, generate_analysis
 
 app = FastAPI(title="Transcript Learning Assistant API")
 
@@ -25,7 +25,7 @@ MAX_UPLOAD_BYTES = 256 * 1024
 
 @app.post("/api/analyze")
 async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
-    """Validate and normalize one transcript for a later analysis sprint."""
+    """Validate, normalize, and analyze one transcript."""
     filename = file.filename or ""
     if not filename.lower().endswith(".txt"):
         raise HTTPException(
@@ -55,7 +55,7 @@ async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
         )
 
     try:
-        summary, usage = generate_summary(normalized_transcript)
+        analysis, usage = generate_analysis(normalized_transcript)
     except LLMConfigurationError as exc:
         raise HTTPException(status_code=500, detail=str(exc)) from exc
     except LLMRequestError as exc:
@@ -66,6 +66,6 @@ async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
         "filename": filename,
         "character_count": len(normalized_transcript),
         "word_count": len(normalized_transcript.split()),
-        "summary": summary,
+        **analysis.model_dump(),
         "usage": usage,
     }

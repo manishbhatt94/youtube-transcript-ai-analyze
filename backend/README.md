@@ -14,6 +14,10 @@ python -m uvicorn app.main:app --reload --port 8000
 
 The health endpoint is available at `http://localhost:8000/api/health`.
 
+The analysis endpoint returns `summary`, `action_items`, and exactly five `quiz`
+question-answer objects. The backend parses and validates the model's JSON before
+returning a successful response.
+
 ## Lint and format
 
 Ruff is installed in the backend virtual environment by `requirements-dev.txt`. From

@@ -2,7 +2,7 @@
 
 This repository contains the two-day AI engineering learning project described in [PRODUCT-PLAN-2-DAY-MVP.md](PRODUCT-PLAN-2-DAY-MVP.md).
 
-Sprint 2 adds a `.txt` transcript upload flow. The backend validates and normalizes the file, then returns its normalized word and character counts. LLM analysis is intentionally deferred to the next sprint.
+The app accepts a `.txt` transcript, validates and normalizes it, then returns a grounded summary, action items, and a validated five-question quiz from the configured LLM.
 
 ## Prerequisites
 

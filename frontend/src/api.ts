@@ -6,6 +6,8 @@ export type UploadResponse = {
   character_count: number;
   word_count: number;
   summary: string;
+  action_items: string[];
+  quiz: { question: string; answer: string }[];
   usage: { input_tokens: number; output_tokens: number; total_tokens: number } | null;
 };
 
