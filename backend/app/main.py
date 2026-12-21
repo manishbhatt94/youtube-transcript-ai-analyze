@@ -1,7 +1,17 @@
+from dataclasses import asdict
+from time import perf_counter
+
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.services.llm import LLMConfigurationError, LLMRequestError, generate_analysis
+from app.config import OPENROUTER_MODEL
+from app.services.llm import (
+    PROMPT_VERSION,
+    LLMConfigurationError,
+    LLMRequestError,
+    generate_analysis,
+)
+from app.services.transcript import prepare_passages
 
 app = FastAPI(title="Transcript Learning Assistant API")
 
@@ -27,9 +37,9 @@ MAX_UPLOAD_BYTES = 256 * 1024
 async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
     """Validate, normalize, and analyze one transcript."""
     filename = file.filename or ""
-    if not filename.lower().endswith(".txt"):
+    if not filename.lower().endswith((".txt", ".srt")):
         raise HTTPException(
-            status_code=400, detail="Please upload a .txt transcript file."
+            status_code=400, detail="Please upload a .txt or .srt transcript file."
         )
 
     content = await file.read(MAX_UPLOAD_BYTES + 1)
@@ -48,14 +58,16 @@ async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
             status_code=400, detail="The transcript must be UTF-8 text."
         ) from exc
 
-    normalized_transcript = " ".join(transcript.split())
-    if not normalized_transcript:
+    passages = prepare_passages(transcript, filename.lower().endswith(".srt"))
+    normalized_transcript = " ".join(p.text for p in passages)
+    if not passages:
         raise HTTPException(
             status_code=400, detail="The transcript contains no readable text."
         )
 
+    started = perf_counter()
     try:
-        analysis, usage = generate_analysis(normalized_transcript)
+        analysis, usage = generate_analysis(passages)
     except LLMConfigurationError as exc:
         raise HTTPException(status_code=500, detail=str(exc)) from exc
     except LLMRequestError as exc:
@@ -66,6 +78,10 @@ async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
         "filename": filename,
         "character_count": len(normalized_transcript),
         "word_count": len(normalized_transcript.split()),
+        "prompt_version": PROMPT_VERSION,
+        "model": OPENROUTER_MODEL,
+        "latency_ms": round((perf_counter() - started) * 1000),
+        "passages": {p.id: asdict(p) for p in passages},
         **analysis.model_dump(),
         "usage": usage,
     }

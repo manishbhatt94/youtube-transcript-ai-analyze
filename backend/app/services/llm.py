@@ -1,5 +1,6 @@
 import json
 import logging
+import os
 import time
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -9,14 +10,31 @@ from pydantic import ValidationError
 
 from app.config import OPENROUTER_API_KEY, OPENROUTER_BASE_URL, OPENROUTER_MODEL
 from app.schemas import AnalysisResult
+from app.services.transcript import Passage, format_passages
 
 logger = logging.getLogger("uvicorn.error")
 OPENROUTER_TIMEOUT_SECONDS = 90
-MAX_OUTPUT_TOKENS = 2200
+MAX_OUTPUT_TOKENS = 3500
 
 ANALYSIS_PROMPT = (Path(__file__).parents[1] / "prompts" / "analysis.txt").read_text(
     encoding="utf-8"
 )
+PROMPT_VERSION = os.getenv("PROMPT_VERSION", "v2").strip()
+PROMPT_ADDITIONS = {
+    "v2": "",
+    "v3": """
+Example of evidence use: [P1] Three of five trials improved.
+Good point: "Three of five trials improved." with passage_ids ["P1"].
+Bad point: "All trials improved." This exaggerates the evidence.
+Example action: if the speaker recommends comparing trials, say
+"Compare the trials." Avoid inventing a requirement to run five trials.
+""",
+    "v4": """
+First identify the central ideas and their passage IDs. Then draft the
+summary, actions and quiz from those ideas. Finally check each reference
+and remove unsupported claims. Return only the final JSON.
+""",
+}
 
 
 class LLMConfigurationError(RuntimeError):
@@ -132,8 +150,11 @@ def _log_analysis_parse_error(
 
 
 def generate_analysis(
-    transcript: str,
+    passages: list[Passage],
 ) -> tuple[AnalysisResult, dict[str, int] | None]:
+    if PROMPT_VERSION not in PROMPT_ADDITIONS:
+        raise LLMConfigurationError("PROMPT_VERSION must be v2, v3 or v4.")
+    transcript = format_passages(passages)
     if not OPENROUTER_API_KEY:
         raise LLMConfigurationError(
             "OpenRouter is not configured. Add OPENROUTER_API_KEY to backend/.env."
@@ -168,7 +189,10 @@ def generate_analysis(
         response = client.chat.completions.create(
             model=OPENROUTER_MODEL,
             messages=[
-                {"role": "system", "content": ANALYSIS_PROMPT},
+                {
+                    "role": "system",
+                    "content": ANALYSIS_PROMPT + PROMPT_ADDITIONS[PROMPT_VERSION],
+                },
                 {
                     "role": "user",
                     "content": f"Analyze this transcript:\n\n<transcript>\n{transcript}\n</transcript>",
@@ -248,6 +272,14 @@ def generate_analysis(
     try:
         parsed = json.loads(content.strip())
         result = AnalysisResult.model_validate(parsed)
+        known_ids = {p.id for p in passages}
+        for item in [*result.summary_points, *result.action_items, *result.quiz]:
+            if not set(item.passage_ids) <= known_ids:
+                raise ValueError("Unknown passage reference")
+        if len(result.quiz) < 5 and not result.quiz_insufficient_reason:
+            raise ValueError("Missing explanation for an incomplete quiz")
+        if len(result.quiz) == 5 and result.quiz_insufficient_reason:
+            raise ValueError("Unexpected insufficient-content explanation")
     except (json.JSONDecodeError, TypeError, ValueError) as exc:
         _log_analysis_parse_error(
             exc,

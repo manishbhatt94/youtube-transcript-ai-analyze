@@ -1,11 +1,38 @@
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
-import type { UploadResponse } from "../api";
+import type { Passage, UploadResponse } from "../api";
 
 type AnalysisResultsProps = { result: UploadResponse };
 
 type CopyButtonProps = { label: string; text: string };
 type RevealOnViewProps = { children: ReactNode; className: string };
+
+function formatTime(seconds: number) {
+  const minutes = Math.floor(seconds / 60);
+  return `${minutes}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
+}
+
+function Evidence({ ids, passages }: { ids: string[]; passages: Record<string, Passage> }) {
+  return (
+    <details className="evidence">
+      <summary>Transcript evidence</summary>
+      {ids.map((id) => {
+        const passage = passages[id];
+        if (!passage) return null;
+        const time =
+          passage.start_seconds === null
+            ? ""
+            : ` · ${formatTime(passage.start_seconds)}${passage.end_seconds === null ? "" : `–${formatTime(passage.end_seconds)}`}`;
+        return (
+          <blockquote key={id}>
+            <strong>{id}{time}</strong>
+            <p>{passage.text}</p>
+          </blockquote>
+        );
+      })}
+    </details>
+  );
+}
 
 function RevealOnView({ children, className }: RevealOnViewProps) {
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -82,9 +109,16 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
         <section className="result-section" aria-labelledby="summary-title">
           <div className="section-heading">
             <h3 id="summary-title">Summary</h3>
-            <CopyButton label="summary" text={result.summary} />
+            <CopyButton label="summary" text={result.summary_points.map((p) => p.text).join("\n")} />
           </div>
-          <p className="summary-text">{result.summary}</p>
+          <ul className="action-list">
+            {result.summary_points.map((point, index) => (
+              <li key={index}>
+                {point.text}
+                <Evidence ids={point.passage_ids} passages={result.passages} />
+              </li>
+            ))}
+          </ul>
         </section>
       </RevealOnView>
 
@@ -95,14 +129,17 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
             {result.action_items.length > 0 && (
               <CopyButton
                 label="action items"
-                text={result.action_items.map((item) => `• ${item}`).join("\n")}
+                text={result.action_items.map((item) => `• ${item.text}`).join("\n")}
               />
             )}
           </div>
           {result.action_items.length > 0 ? (
             <ul className="action-list">
-              {result.action_items.map((item) => (
-                <li key={item}>{item}</li>
+              {result.action_items.map((item, index) => (
+                <li key={index}>
+                  {item.text}
+                  <Evidence ids={item.passage_ids} passages={result.passages} />
+                </li>
               ))}
             </ul>
           ) : (
@@ -135,6 +172,9 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
               </button>
             </div>
           </div>
+          {result.quiz_insufficient_reason && (
+            <p className="empty-result">{result.quiz_insufficient_reason}</p>
+          )}
           <ol className="quiz-list">
             {result.quiz.map((item) => (
               <li key={item.question}>
@@ -146,6 +186,7 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
                 >
                   <div className="answer-reveal-inner">
                     <p className="quiz-answer">{item.answer}</p>
+                    {showAnswers && <Evidence ids={item.passage_ids} passages={result.passages} />}
                   </div>
                 </div>
               </li>
@@ -156,6 +197,7 @@ export function AnalysisResults({ result }: AnalysisResultsProps) {
 
       {result.usage && (
         <p className="usage-note">
+          {result.prompt_version} · {result.model} · {result.latency_ms} ms ·
           Model usage: {result.usage.total_tokens.toLocaleString()} tokens
         </p>
       )}

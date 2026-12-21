@@ -30,9 +30,9 @@ export function App() {
     const file = event.target.files?.[0] ?? null;
     setError(null);
     setAccepted(null);
-    if (file && !file.name.toLowerCase().endsWith(".txt")) {
+    if (file && !/\.(txt|srt)$/i.test(file.name)) {
       setSelectedFile(null);
-      setError("Please choose a .txt transcript file.");
+      setError("Please choose a .txt or .srt transcript file.");
       return;
     }
     if (file && file.size > 256 * 1024) {

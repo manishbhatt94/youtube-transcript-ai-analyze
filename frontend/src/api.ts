@@ -5,10 +5,23 @@ export type UploadResponse = {
   filename: string;
   character_count: number;
   word_count: number;
-  summary: string;
-  action_items: string[];
-  quiz: { question: string; answer: string }[];
+  summary_points: EvidencePoint[];
+  action_items: EvidencePoint[];
+  quiz: { question: string; answer: string; passage_ids: string[] }[];
+  quiz_insufficient_reason: string | null;
+  passages: Record<string, Passage>;
+  prompt_version: string;
+  model: string;
+  latency_ms: number;
   usage: { input_tokens: number; output_tokens: number; total_tokens: number } | null;
+};
+
+export type EvidencePoint = { text: string; passage_ids: string[] };
+export type Passage = {
+  id: string;
+  text: string;
+  start_seconds: number | null;
+  end_seconds: number | null;
 };
 
 export async function uploadTranscript(file: File): Promise<UploadResponse> {

@@ -24,13 +24,13 @@ export function TranscriptUpload({
         Transcript file
       </label>
       <p className="file-help" id="transcript-help">
-        Choose a NoteGPT text transcript without timestamps (.txt, up to 256 KiB).
+        Choose a text transcript or SRT subtitles (.txt or .srt, up to 256 KiB).
       </p>
       <input
         id="transcript-file"
         name="transcript-file"
         type="file"
-        accept=".txt,text/plain"
+        accept=".txt,.srt,text/plain"
         aria-describedby="transcript-help"
         disabled={isSubmitting}
         onChange={onFileChange}

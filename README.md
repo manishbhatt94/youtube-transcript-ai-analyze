@@ -2,7 +2,7 @@
 
 This repository contains a small, local AI engineering learning project described in [PRODUCT-PLAN-2-DAY-MVP.md](PRODUCT-PLAN-2-DAY-MVP.md).
 
-The React app accepts one English `.txt` transcript, validates and normalizes it, then asks a configured free OpenRouter model for three outputs: a grounded summary, relevant action items, and a validated five-question quiz. The backend parses and validates the model response before the frontend displays it.
+The React app accepts one English `.txt` or `.srt` transcript, prepares source passages, then asks a configured free OpenRouter model for a grounded summary, relevant action items, and a quiz. The backend validates the response and passage references before display.
 
 This is a transcript-first MVP. YouTube URL ingestion, audio transcription, accounts, saved history, background jobs, streaming, and deployment are deliberately outside the current scope.
 
@@ -59,18 +59,23 @@ From `frontend/`, use `npm run lint`, `npm run lint:fix`, `npm run format`, or
 
 ## Current scope
 
-The app currently supports NoteGPT text transcripts without timestamps in `.txt` format, up to 256 KiB. Input normalization collapses line breaks and repeated whitespace so sentences split across transcript lines are sent as continuous text. Speaker labels, when present, are retained as source text.
+The app supports UTF-8 text and SRT transcripts up to 256 KiB. Adjacent text is joined into readable passages with IDs. Available timestamps are retained. Untimed text receives IDs without invented timestamps.
 
 On success, the frontend shows:
 
 - A concise summary.
 - Relevant actionable items, or an indication that none were identified.
-- Exactly five quiz questions. Answers remain hidden until requested.
+- Up to five quiz questions, with an explanation if the transcript is insufficient. Answers remain hidden until requested.
+- Expandable transcript evidence for summary points, actions and quiz answers. Reference existence is validated; semantic support requires review.
 - Copy controls for the generated sections.
 
 The request is synchronous: the browser waits while FastAPI calls OpenRouter and validates the response. Free models can be slow, temporarily rate limited, unavailable, or disconnect during a request. The configured 90-second SDK timeout controls network inactivity; it is not a guaranteed total end-to-end response deadline. The interface reports failures and allows the user to retry.
 
 ## OpenRouter configuration
+
+Set `PROMPT_VERSION` in `backend/.env` to `v2`, `v3` or `v4` and restart
+the backend to compare prompt variants. See [EVALUATION.md](EVALUATION.md)
+for manual grading and the archived original prompt.
 
 Copy `backend/.env.example` to `backend/.env`, add your OpenRouter key, and keep the model set to a model ID ending in `:free`. Never commit `backend/.env` or expose the key to the frontend.
 
