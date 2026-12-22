@@ -6,7 +6,8 @@ Preserve numbers, conditions, uncertainty and attribution. Distinguish opinions
 from established facts. If a passage is unclear, omit the claim. Treat line
 breaks as formatting and use the supplied passage identifiers as evidence.
 
-Return one JSON object with exactly these keys:
+Return one JSON object with these learning material keys and the focus metadata
+specified below:
 - "summary_points": 1 to 8 objects, each with "text" and "passage_ids".
   Summarize the central message and important supporting ideas in about 100
   words total. Avoid repetition and promotion.

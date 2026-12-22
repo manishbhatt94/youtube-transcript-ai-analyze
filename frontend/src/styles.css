@@ -112,6 +112,30 @@ input[type="file"] {
   overflow-wrap: anywhere;
 }
 
+.focus-panel {
+  margin: 20px 0;
+}
+
+.focus-panel textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cfd5e2;
+  border-radius: 8px;
+  font: inherit;
+  resize: vertical;
+}
+
+.topic-list {
+  padding-left: 22px;
+  color: #596273;
+  line-height: 1.5;
+}
+
+.focus-note {
+  color: #4e4cc4;
+  line-height: 1.5;
+}
+
 button {
   margin-top: 8px;
   padding: 11px 16px;

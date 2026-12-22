@@ -1,3 +1,5 @@
+from typing import Literal
+
 from pydantic import BaseModel, ConfigDict, Field
 
 
@@ -21,3 +23,13 @@ class AnalysisResult(StrictModel):
     action_items: list[EvidencePoint] = Field(max_length=5)
     quiz: list[QuizItem] = Field(max_length=5)
     quiz_insufficient_reason: str | None = None
+    focus_status: Literal["not_requested", "applied", "partially_applied", "ignored"]
+    focus_sentence: str | None = Field(max_length=200)
+
+
+class Topic(StrictModel):
+    name: str = Field(min_length=1, max_length=100)
+
+
+class TopicsResult(StrictModel):
+    topics: list[Topic] = Field(min_length=1, max_length=8)

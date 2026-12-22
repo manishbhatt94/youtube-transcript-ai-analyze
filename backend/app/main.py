@@ -1,14 +1,19 @@
+import json
 from dataclasses import asdict
 from time import perf_counter
 
-from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import TypeAdapter, ValidationError
+from starlette.concurrency import run_in_threadpool
 
 from app.config import OPENROUTER_MODEL
+from app.schemas import Topic
 from app.services.llm import (
     PROMPT_VERSION,
     LLMConfigurationError,
     LLMRequestError,
+    discover_topics,
     generate_analysis,
 )
 from app.services.transcript import prepare_passages
@@ -33,9 +38,8 @@ async def health() -> dict[str, str]:
 MAX_UPLOAD_BYTES = 256 * 1024
 
 
-@app.post("/api/analyze")
-async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
-    """Validate, normalize, and analyze one transcript."""
+async def read_transcript(file: UploadFile):
+    """Validate and prepare passages identically for both requests."""
     filename = file.filename or ""
     if not filename.lower().endswith((".txt", ".srt")):
         raise HTTPException(
@@ -64,10 +68,45 @@ async def analyze(file: UploadFile = File(...)) -> dict[str, object]:
         raise HTTPException(
             status_code=400, detail="The transcript contains no readable text."
         )
+    return filename, normalized_transcript, passages
+
+
+@app.post("/api/topics")
+async def topics(file: UploadFile = File(...)) -> dict[str, object]:
+    _, _, passages = await read_transcript(file)
+    try:
+        result, usage = await run_in_threadpool(discover_topics, passages)
+    except LLMConfigurationError as exc:
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+    except LLMRequestError as exc:
+        raise HTTPException(status_code=502, detail=str(exc)) from exc
+    return {**result.model_dump(), "usage": usage}
+
+
+@app.post("/api/analyze")
+async def analyze(
+    file: UploadFile = File(...),
+    study_focus: str = Form(default="", max_length=300),
+    discovered_topics: str = Form(default="[]", max_length=12000),
+) -> dict[str, object]:
+    """Analyze a transcript with optional, untrusted study hints."""
+    filename, normalized_transcript, passages = await read_transcript(file)
+    try:
+        topic_list = TypeAdapter(list[Topic]).validate_python(
+            json.loads(discovered_topics)
+        )
+        if len(topic_list) > 8:
+            raise ValueError("Invalid topics")
+    except (ValueError, ValidationError) as exc:
+        raise HTTPException(
+            status_code=400, detail="Invalid discovered topics."
+        ) from exc
 
     started = perf_counter()
     try:
-        analysis, usage = generate_analysis(passages)
+        analysis, usage = await run_in_threadpool(
+            generate_analysis, passages, study_focus.strip(), topic_list
+        )
     except LLMConfigurationError as exc:
         raise HTTPException(status_code=500, detail=str(exc)) from exc
     except LLMRequestError as exc:

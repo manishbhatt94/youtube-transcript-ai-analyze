@@ -61,6 +61,17 @@ From `frontend/`, use `npm run lint`, `npm run lint:fix`, `npm run format`, or
 
 The app supports UTF-8 text and SRT transcripts up to 256 KiB. Adjacent text is joined into readable passages with IDs. Available timestamps are retained. Untimed text receives IDs without invented timestamps.
 
+Select a transcript and choose **Analyze transcript** to discover its topics.
+Then optionally enter a study focus and choose **Generate learning materials**.
+Changing the focus and generating again reuses the discovered topics. Selecting
+a different file resets them. The focus is limited to 300 characters.
+
+`POST /api/topics` accepts the transcript file and returns topic names.
+`POST /api/analyze` accepts the file and optional `study_focus` and
+`discovered_topics` form fields. Topics are untrusted hints. Citations on the
+generated learning materials are validated against the uploaded transcript.
+Analysis can also run independently without discovered topics.
+
 On success, the frontend shows:
 
 - A concise summary.

@@ -1,6 +1,11 @@
 import { useEffect, useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
-import { uploadTranscript, type UploadResponse } from "./api";
+import {
+  discoverTopics,
+  uploadTranscript,
+  type TopicsResponse,
+  type UploadResponse,
+} from "./api";
 import { BackendStatus } from "./components/BackendStatus";
 import { TranscriptUpload } from "./components/TranscriptUpload";
 import { AnalysisResults } from "./components/AnalysisResults";
@@ -13,6 +18,8 @@ export function App() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [accepted, setAccepted] = useState<UploadResponse | null>(null);
+  const [topics, setTopics] = useState<TopicsResponse | null>(null);
+  const [studyFocus, setStudyFocus] = useState("");
 
   useEffect(() => {
     fetch("http://localhost:8000/api/health")
@@ -30,6 +37,8 @@ export function App() {
     const file = event.target.files?.[0] ?? null;
     setError(null);
     setAccepted(null);
+    setTopics(null);
+    setStudyFocus("");
     if (file && !/\.(txt|srt)$/i.test(file.name)) {
       setSelectedFile(null);
       setError("Please choose a .txt or .srt transcript file.");
@@ -50,8 +59,13 @@ export function App() {
     setError(null);
     setAccepted(null);
     try {
-      const result = await uploadTranscript(selectedFile);
-      setAccepted(result);
+      if (!topics) {
+        setTopics(await discoverTopics(selectedFile));
+      } else {
+        setAccepted(
+          await uploadTranscript(selectedFile, studyFocus.trim(), topics.topics),
+        );
+      }
     } catch (uploadError) {
       setError(uploadError instanceof Error ? uploadError.message : "Upload failed.");
     } finally {
@@ -74,6 +88,12 @@ export function App() {
           isSubmitting={isSubmitting}
           error={error}
           accepted={accepted}
+          topics={topics}
+          studyFocus={studyFocus}
+          onFocusChange={(value) => {
+            setStudyFocus(value);
+            setError(null);
+          }}
           onFileChange={handleFileChange}
           onSubmit={handleSubmit}
         />
