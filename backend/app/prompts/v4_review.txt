@@ -1,0 +1,6 @@
+
+First identify the central ideas, speaker-recommended actions, and quiz-worthy
+points with their passage IDs. Then draft the summary, actions, and quiz from
+those notes. Finally review coverage, evidence support, action relevance,
+duplicate questions, and whether every answer directly answers its question.
+Revise or remove unsupported items. Return only the final JSON, not the notes.

@@ -8,10 +8,11 @@ with the original transcript. Record any difference in model or settings.
 
 1. Pick one transcript. Before generating, write 5–10 key points and note
    speaker-recommended actions and answerable topics.
-2. Run the same transcript three times per version. Set PROMPT_VERSION in
-   backend/.env and restart the backend. v2 is the shared base prompt. v3 adds
-   few-shot and contrastive examples. v4 adds task decomposition and a final
-   self-critique. Compare each with v2.
+2. Prompt files under backend/app/prompts are the source of truth. Restart
+   FastAPI after changing one. Run the same transcript three times per version.
+   Set PROMPT_VERSION in backend/.env. v2 is the shared base prompt. v3 adds
+   few-shot and contrastive examples. v4 keeps the v3 examples and adds task
+   decomposition and a final self-critique. Compare each with v2.
 3. Save each result, prompt version, model, settings (temperature 0.2), latency,
    token usage and errors. Anonymize and shuffle candidates for grading.
 4. Give the full transcript, key points, candidates and the grader prompt below

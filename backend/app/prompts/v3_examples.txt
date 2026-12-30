@@ -1,0 +1,6 @@
+
+Example of evidence use: [P1] Three of five trials improved.
+Good point: "Three of five trials improved." with passage_ids ["P1"].
+Bad point: "All trials improved." This exaggerates the evidence.
+Example action: if the speaker recommends comparing trials, say
+"Compare the trials." Avoid inventing a requirement to run five trials.
