@@ -14,7 +14,7 @@ from app.services.transcript import Passage, format_passages
 
 logger = logging.getLogger("uvicorn.error")
 OPENROUTER_TIMEOUT_SECONDS = 90
-MAX_OUTPUT_TOKENS = 3500
+MAX_OUTPUT_TOKENS = 5000
 
 ANALYSIS_PROMPT = (Path(__file__).parents[1] / "prompts" / "analysis.txt").read_text(
     encoding="utf-8"
@@ -30,9 +30,11 @@ Example action: if the speaker recommends comparing trials, say
 "Compare the trials." Avoid inventing a requirement to run five trials.
 """,
     "v4": """
-First identify the central ideas and their passage IDs. Then draft the
-summary, actions and quiz from those ideas. Finally check each reference
-and remove unsupported claims. Return only the final JSON.
+First identify the central ideas, speaker-recommended actions, and quiz-worthy
+points with their passage IDs. Then draft the summary, actions, and quiz from
+those notes. Finally review coverage, evidence support, action relevance,
+duplicate questions, and whether every answer directly answers its question.
+Revise or remove unsupported items. Return only the final JSON, not the notes.
 """,
 }
 

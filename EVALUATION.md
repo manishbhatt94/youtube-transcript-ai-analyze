@@ -9,8 +9,9 @@ with the original transcript. Record any difference in model or settings.
 1. Pick one transcript. Before generating, write 5–10 key points and note
    speaker-recommended actions and answerable topics.
 2. Run the same transcript three times per version. Set PROMPT_VERSION in
-   backend/.env and restart the backend. v2 is grounded output, v3 adds an
-   example, and v4 adds staged instructions to v2. Compare v3 and v4 with v2.
+   backend/.env and restart the backend. v2 is the shared base prompt. v3 adds
+   few-shot and contrastive examples. v4 adds task decomposition and a final
+   self-critique. Compare each with v2.
 3. Save each result, prompt version, model, settings (temperature 0.2), latency,
    token usage and errors. Anonymize and shuffle candidates for grading.
 4. Give the full transcript, key points, candidates and the grader prompt below
@@ -29,11 +30,13 @@ with the original transcript. Record any difference in model or settings.
   1 means mostly irrelevant.
 - Clarity: 5 means clear and coherent, 3 means awkward or repetitive,
   1 means difficult to understand.
-- Actions: 5 means supported, specific and useful, 3 means vague or partly
-  supported, 1 means invented. An empty list is correct when none are given.
-- Quiz: 5 means distinct, answerable questions with correct answers covering
-  key ideas, 3 means gaps or ambiguity, 1 means unsupported or incorrect.
-  Accept fewer questions when the source is insufficient and explained.
+- Actions: 5 means the model finds supported, specific and useful actions,
+  3 means it misses some or includes a vague item, 1 means invented actions.
+  An empty list is correct only when the transcript offers no relevant action.
+- Quiz: 5 means five distinct, answerable questions with correct answers
+  covering key ideas, 3 means fewer supported questions with a clear reason
+  or some ambiguity, 1 means unsupported or incorrect questions. Fewer than
+  five is acceptable when the transcript cannot support five without guessing.
 
 Record scores and specific evidence for each candidate. Flag major
 contradictions regardless of average score. Compare disagreements with the
