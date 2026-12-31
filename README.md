@@ -6,6 +6,15 @@ The React app accepts one English `.txt` or `.srt` transcript, prepares source p
 
 This is a transcript-first MVP. YouTube URL ingestion, audio transcription, accounts, saved history, background jobs, streaming, and deployment are deliberately outside the current scope.
 
+## Project Demo
+
+https://github.com/user-attachments/assets/0e245f3a-1541-43c6-9c15-cac467ff3b36
+
+
+https://github.com/user-attachments/assets/1bd21854-a5cf-422b-81bf-ccbcb8b6f197
+
+<br>
+
 ## Prerequisites
 
 - Python 3.11 or newer
