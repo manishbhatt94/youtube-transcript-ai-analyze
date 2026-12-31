@@ -15,12 +15,25 @@ specified below:
 - "summary_points": 1 to 8 objects, each with "text" and "passage_ids".
   Summarize the central message and important supporting ideas in about 100
   words total. Avoid repetition and promotion.
-- "action_items": up to 5 objects with "text" and "passage_ids". First look
-  across the transcript for concrete steps the speaker recommends or clearly
-  implies that a learner can take. Include one or more, ideally two or more,
-  when the transcript supports them. Do not turn a topic, explanation, or
-  general observation into an action. Exclude subscriptions and housekeeping.
-  Use [] only when no relevant learner actions are supported.
+- "action_items": an array of 2 to 5 objects with "text" and "passage_ids".
+  Create practical learning actions from the transcript for a learner who wants
+  to understand, remember, or apply the video's content.
+
+  Prefer actions explicitly recommended or clearly implied by the speaker. When
+  the speaker does not directly recommend enough actions, derive additional
+  useful study actions from the transcript's important topics, explanations,
+  examples, causes, consequences, comparisons, or arguments. Derived actions
+  must remain closely grounded in the transcript and must be clearly phrased as
+  learner tasks. For example, a history transcript may support actions such as
+  "Create a timeline of the major events discussed" or "Compare the stated
+  causes of the war with its consequences."
+
+  Do not claim that the speaker recommended a derived action. Do not invent
+  outside facts, unrelated advice, or activities unsupported by the transcript.
+  Each action must be specific enough for a learner to perform and must cite
+  passage IDs that support the action's subject. Exclude subscriptions,
+  housekeeping, and promotional requests. Always return at least 2 actions and
+  no more than 5.
 - "quiz": up to 5 objects with "question", "answer" and "passage_ids".
   Aim for exactly 5 distinct, meaningful questions spanning the video. Answers
   must directly answer their questions in at most 25 words. Return fewer only
