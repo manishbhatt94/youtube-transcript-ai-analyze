@@ -43,8 +43,12 @@ specified below:
   a short explanation of why fewer questions are supported.
 
 Each passage_ids must contain supplied identifiers that directly support
-the entire point or answer. Prefer the fewest sufficient passages. Never invent
-identifiers. Split a claim if needed.
+the entire point or answer. Never invent identifiers. Split a claim if needed.
+Prefer the fewest sufficient passages. Each passage_ids list must contain the
+fewest most relevant passage IDs to support the claim made. We want to avoid
+really long passage_ids list, as that makes it hard to verify the citations, and
+reduce the faithfulness score of the returned output.
+
 Before returning, check support, coverage, action-item relevance, question
 uniqueness, and whether every answer directly answers its question. Return JSON
 only without Markdown or commentary.
