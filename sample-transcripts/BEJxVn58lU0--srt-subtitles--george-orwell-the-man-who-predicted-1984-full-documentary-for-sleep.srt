@@ -1,0 +1,771 @@
+1
+00:00:00,000 --> 00:01:19,000
+Good evening and welcome to Nighttime Biographies. Tonight we enter the world of George Orwell, a man who witnessed empire, poverty, war, propaganda, and political deception and transformed those experiences into some of the most powerful warnings of the 20th century. Imagine a man who spent 5 years enforcing the laws of an empire he despised. Imagine a writer who lived in genuine poverty by choice, scrubbing dishes in hotel kitchens, sleeping in flophouses among tramps simply so he could understand what poverty truly felt
+
+2
+00:00:39,000 --> 00:01:48,000
+like. Imagine a soldier who traveled to a foreign war not for glory or money, but because he believed with his whole heart that fascism had to be fought wherever it appeared, and who was shot through the throat for that belief and lived. Imagine finally a dying man who spent his last strength in a cold room on a remote Scottish island and later in a hospital bed in London writing a novel that would warn humanity more clearly than any other book of the 20th century about the dangers of power without
+
+3
+00:01:14,000 --> 00:02:36,000
+truth. This is the story of George Orwell. It is worth saying before anything else that George Orwell was not his real name. He was born Eric Arthur Blair and the man the world came to know as Orwell was in some sense a creation, a persona built carefully by a shy, awkward, chronically ill Englishman who wanted his writing to stand apart from his private self. Few writers in history have so thoroughly split themselves into two people. Eric Blair was the private man, uncertain, often lonely, tall and
+
+4
+00:01:55,000 --> 00:03:05,000
+stooped, with a thin mustache and a persistent cough that would eventually kill him. George Orwell was the public voice, clear, unflinching, plain spoken, a voice that told people uncomfortable truths in language so simple that a child could follow the argument, even when the argument concerned the darkest machinery of the modern state. Here was a man who came from a family that considered itself part of the English upper class, yet who spent much of his adult life among the poorest people in Europe, choosing hunger and hardship as
+
+5
+00:02:30,000 --> 00:03:39,000
+if they were subjects to be studied in a laboratory. Here was a man educated at one of England's most exclusive schools alongside boys who would go on to run the empire, who grew to hate that very empire and the class system that produced it. Here was a democratic socialist, a man who believed passionately in fairness and equality, who nonetheless wrote the two books most often quoted by people who despise socialism. And here was a novelist who wrote two of the most famous books in the English language and who died
+
+6
+00:03:05,000 --> 00:04:24,000
+believing in his heart that he had failed as a writer. How does a person become this bundle of contradictions? How does a sickly boy from a minor colonial family become the conscience of a century? That is the question this story will try to answer. But to understand how Eric Blair became George Orwell, we have to go back to the very beginning to a small town in eastern India in the year 1903 to a family that was in almost every visible way entirely unremarkable. Before we go there, a small favor.
+
+7
+00:03:44,000 --> 00:04:58,000
+If you find comfort in stories like this one, in the quiet company of a voice recounting a life fully lived, consider following along for future evenings. There is no urgency in that request, only an invitation, extended the way one might mention a good book to a friend before turning down the lamp. Now, let us go back. Let us go back to the town of Matihari in the Bengal presidency of British India where on the 25th of June in 1903 a boy was born who would one day teach the world to fear the phrase big
+
+8
+00:04:21,000 --> 00:05:39,000
+brother is watching you. To understand Eric Blair you must first understand the world of the British Empire at its height. A world so vast and so confident in its own permanence that few who lived within it could imagine it ever ending. In 1903, the British Empire covered nearly a quarter of the Earth's land surface. It governed hundreds of millions of people across five continents through a small class of administrators, soldiers, and merchants. Most of them educated at the same handful of schools,
+
+9
+00:05:00,000 --> 00:06:13,000
+sharing the same values, the same manners, the same unshakable belief that England had been chosen by history to bring order to the world. India was the jewel of this empire. And within India, the machinery of British rule depended on thousands of minor officials who kept the vast apparatus running. One of these officials was Richard Wmsley Blair, Eric's father, a man who worked for the opium department of the Indian Civil Service. His job, stripped of its bureaucratic dignity, was to oversee the cultivation and processing
+
+10
+00:05:36,000 --> 00:06:51,000
+of opium, which the British government grew in India and sold at enormous profit to China. It was not glamorous work, and it placed the Blair family firmly in the lower ranks of what the English in India called, with a certain dry humor, the shabby gentile, a class of people who possessed all the manners and pretensions of the upper class without any of its money. Richard Blair had married Ida Marble Lemuzine in 1897. Ida came from a family with French roots that had settled in Burma, where her
+
+11
+00:06:14,000 --> 00:07:24,000
+father worked in the timber trade. She was 18 years younger than her husband, quickwitted, politically curious in a way somewhat unusual for a woman of her station, and by most accounts far more vivacious and engaged with the world than the reserved older man she had married. Richard was, by the time Eric came along, already in his mid-4s, a distant figure, even within his own household, a man who would spend long stretches of Eric's childhood absent, posted to remote stations in the Indian
+
+12
+00:06:49,000 --> 00:08:08,000
+countryside, appearing at home only rarely, like a visiting relative rather than a father in daily residence. The family already had one daughter, Marjgerie, born in 1898, 5 years before Eric. A third child, a daughter named Avil, would follow. In 1908, Eric would spend his entire childhood positioned between these two sisters, closer in many ways to Avil, the younger one, than to Marjgery, who felt more like a distant, more grown-up presence. Eric Arthur Blair was born on the 25th of June, 1903 in the family's modest
+
+13
+00:07:29,000 --> 00:08:42,000
+bungalow in Matihari. The heat of the Indian summer would have pressed against the walls of that house on the day of his birth, the air thick and still in the way that only the months before the monsoon can produce. He was given the name Eric after a popular novel of moral instruction that his mother admired, and Arthur as a nod to family tradition. There was nothing in the naming, nothing in the circumstances of his arrival that suggested anything unusual awaited this particular infant. What is worth noting and what Eric
+
+14
+00:08:05,000 --> 00:09:19,000
+himself would later reflect on with a kind of ironic detachment is that his earliest experience of the world was one of privilege built on a foundation his family did not fully control and in most ways did not fully possess either. The Blair were comfortable by Indian standards, employing servants as almost every British family in India did, living in a bungalow with more rooms than a family of their income could have afforded back in England. Yet within the tight statusconscious world of the British in India, they were
+
+15
+00:08:42,000 --> 00:09:54,000
+considered barely respectable, dependent entirely on Richard's civil service salary, without land, without capital, without the deeper family wealth that marked the truly upper classes. Servants in the household, cooks, gardeners, nursemaids, would have outnumbered the family members themselves. an arrangement so ordinary within the British colonial world that it would have seemed to young Eric had he been old enough to notice such things consciously simply the natural order of the universe rather than a specific and
+
+16
+00:09:18,000 --> 00:10:30,000
+temporary historical arrangement built on conquest and inequality. This left an impression on Eric that would surface again and again throughout his life. the sensation of being an insider who felt deep down like an outsider. He would later describe his family's social position with a phrase that became famous, calling them part of the lower upper middle class, a group he defined as people who had the tastes and instincts of the wealthy without the money to support them. It was a precise almost clinical piece
+
+17
+00:09:54,000 --> 00:11:05,000
+of self- diagnosis and it explains a great deal about the discomfort that would follow him for the rest of his life. A discomfort with belonging fully to any group, a habit of standing slightly apart and observing even the world that had produced him. The town of Motihari itself sat within a landscape of flat agricultural plains given over largely to the cultivation of the poppy plants from which opium was extracted. A crop whose economics Richard Blair's daily work existed to manage. It was a
+
+18
+00:10:30,000 --> 00:11:44,000
+place far removed in every sense from the England that Eric would come to think of as home, and he would carry no conscious memories of it at all. In 1904, when Eric was not yet one year old, his mother Ida made a decision that would define the shape of his childhood. She took Eric and his older sister Marjorie back to England, settling in the small town of Henley on Tempames, leaving Richard behind in India to continue his career. This was not an unusual arrangement for families of the British colonial service. Children were
+
+19
+00:11:07,000 --> 00:12:18,000
+frequently raised in England, considered a healthier climate and a better environment for their education, while fathers remained abroad, sending money and occasional letters. But it meant that for the first years of his life, Eric Blair grew up essentially fatherless in a household of women in the quiet, damp, green English countryside so different from the heat and dust of Bengal that he could not possibly have remembered it. The England that received the infant Eric Blair was a nation at a strange hinge point in its
+
+20
+00:11:42,000 --> 00:12:56,000
+own history. The old Victorian certainties were beginning to crack, though few people could yet feel the full weight of what was coming. Motorcars were still a novelty. The suffragette movement was gathering its early strength. And far off, in the capitals of Europe, the alliances were forming that would within a decade drag the entire continent into a war more terrible than any before it. None of this touched the small house in Henley directly, of course. What touched Eric directly was much smaller and much
+
+21
+00:12:19,000 --> 00:13:34,000
+quieter. The sound of his mother's voice reading aloud, the particular quality of English light in autumn, the long stretches of solitude that a shy, imaginative child learns to fill with private stories. Eric would later say that he first became conscious of himself in the way a person becomes conscious of being a distinct person with a distinct interior life around the age of four. It was during this period in this quiet corner of Oxfordshire surrounded mostly by his mother and his sisters that the earliest
+
+22
+00:12:56,000 --> 00:14:15,000
+layer of his personality began to form. watchful, a little apart, comfortable in solitude, and already in some small way aware that his family's respectability rested on foundations thinner than they appeared. Richard Blair returned from India for a lengthy leave in 1907 when Eric was four, and the family briefly lived together as a complete unit for the first time that Eric could actually remember. But the reunion was brief. Richard's leave ended and he returned to India, not to come back to live with the family
+
+23
+00:13:36,000 --> 00:14:48,000
+permanently until 1912, when Eric was nearly 9 years old and by then retired from the civil service. For most of Eric's early childhood, then his father existed primarily as an idea, a distant authority figure represented by occasional letters, and the vague understanding that somewhere far away, a man was working to support them. When Richard did finally return for good, Eric later admitted that his father felt almost like a stranger, an elderly man he was told to call father, a title that
+
+24
+00:14:12,000 --> 00:15:25,000
+did not initially carry much emotional weight. This absence shaped Eric in a particular way. He grew up primarily under the influence of his mother, a woman whose own tastes ran toward books, ideas, and a kind of restless intellectual curiosity that was somewhat unusual for a woman of her background and era. Ida Blair had before her marriage been drawn to progressive causes. She had some sympathy for the suffragette movement, and she encouraged reading an independent thought in her children in a way that a more
+
+25
+00:14:48,000 --> 00:15:54,000
+conventional household might not have. It was Ida who first noticed that her son had an unusual gift with language. Eric began composing verse before he'd even learned to write it down properly, dictating poems to his mother, who wrote them out for him. One of these early poems written when he was perhaps four or five survives. A small unremarkable piece of juvenile verse about a tiger, but notable simply because it was preserved at all. Evidence that even then someone recognized something worth
+
+26
+00:15:22,000 --> 00:16:47,000
+keeping in the boy's scribbled sentences. At the age of six in 1911, Eric was sent away to a small Anglican convent day school in Henley. This was standard practice for children of his class, though the separation from home, even a partial one, marked an early lesson in independence, sometimes a harsh one. Two years later, in 1911, his parents made a decision that would shape the entire architecture of his adolescence. They sent him away to a preparatory boarding school called St. Cyprians located on the Sussex coast
+
+27
+00:16:04,000 --> 00:17:12,000
+in the town of Eastborne. He was 8 years old. St. Cyprians was by the standards of English preparatory schools a serious and academically ambitious institution. One that had built its reputation on successfully placing boys into the great public schools of England, including Eaton, the most prestigious of them all. The school offered Eric's parents a significant reduction in fees, apparently because the headmaster and his wife recognized in the boy an unusual intellectual talent that might,
+
+28
+00:16:38,000 --> 00:17:48,000
+if properly cultivated, bring the school prestige through a scholarship to a top public school. This arrangement, generous as it might sound, came with a hidden cost that Eric would spend the rest of his life resenting. He was made to feel constantly and often cruy that he was there on charity, that his family could not truly afford a place among the other boys, and that he owed a debt of gratitude and performance in exchange for his reduced fees. Eric would later write about his years at St. Cyprians in
+
+29
+00:17:13,000 --> 00:18:33,000
+a long, bitter, unsparing essay titled Such Such Were the Joys, which was considered too personally damaging to certain people still living to be published during his lifetime. It appeared only after his death. In that essay, he described a world of cold dormitories, inadequate food, arbitrary cruelty, and psychological humiliation administered by a headmaster's wife the boy's nicknamed with a peculiar cruelty of children. Flip. He described being beaten, being shamed for bedwetting, being made to feel from a very young age
+
+30
+00:17:53,000 --> 00:19:03,000
+that failure was a moral defect rather than simply a part of growing up. Whether every detail in that essay was entirely accurate, and biographers have long debated how much of it reflects the bitterness of an adult looking back rather than the precise reality of the child's daily experience. There is no question that Eric's years at St. Cyprians left a permanent mark. He emerged from that school with a lifelong visceral sensitivity to injustice, to the abuse of power by those who hold it over those who cannot
+
+31
+00:18:28,000 --> 00:19:49,000
+resist, and to the hypocrisy of institutions that claim to serve the young while actually serving themselves. And yet, whatever damage St. Cyprians did to the boy, it also delivered on its academic promise. Eric won a scholarship first to Wellington College where he spent only a single unhappy term and then in 1917 to Eaton College, the most famous school in England, the training ground of prime ministers, generals, and the aristocracy itself. It was an extraordinary achievement for a boy from a family of Eric's modest
+
+32
+00:19:08,000 --> 00:20:26,000
+means, a testament to genuine intellectual gifts that had somehow survived the grinding machinery of St. Cyprians. At Eaton, curiously, Eric seemed to relax. Removed from the desperate charity case status he had endured at St. Cyprians surrounded by boys whose families were in most cases genuinely wealthy. Eric found a strange kind of freedom in simply being unremarkable. One clever boy among many clever wealthy boys. He did not distinguish himself academically at Eaton in any conventional sense, choosing instead to
+
+33
+00:19:47,000 --> 00:21:00,000
+read voraciously on his own outside the formal curriculum, developing a deep familiarity with English literature, particularly the works of writers like Jonathan Swift, whose satirical, unflinching view of human folly would echo throughout Eric's later work. One of his teachers at Eaton was Aldus Huxley, then a young instructor of French, who would himself go on to write one of the other great dystopian novels of the 20th century. It is one of history's small resonant coincidences that the future authors of two of the
+
+34
+00:20:24,000 --> 00:21:38,000
+century's most famous visions of a controlled dehumanized future once sat in the same small classroom, teacher and student, neither one yet aware of what they would become. Eric's time at Eaton also exposed him, for the first time in a sustained way, to the peculiar texture of English upperass life. the boys who would go on to inherit titles, seats in parliament, and senior positions throughout the empire that Britain still ruled. He observed these classmates with the same careful, slightly detached
+
+35
+00:21:01,000 --> 00:22:10,000
+attention he would later bring to his study of tramps and coal miners, noting their easy, unexamined confidence, their assumption that the world's arrangement of privilege and poverty was simply the natural order of things rather than a system that had been constructed and could therefore be dismantled. This early close-up study of the ruling class, conducted from a position just barely inside its boundaries, gave Orwell an understanding of English class dynamics that would inform nearly everything he wrote for the rest of his
+
+36
+00:21:35,000 --> 00:22:49,000
+life. An understanding built not from theoretical study, but from years of direct personal observation among people who did not realize they were being studied. He also continued throughout his eaten years to develop the habits of independent reading that would sustain him for the rest of his life. He read widely and without much system, moving from adventure novels to serious political writing to poetry, absorbing influences that would surface later in unexpected combinations throughout his own work. He was, by his own later
+
+37
+00:22:12,000 --> 00:23:25,000
+admission, a mediocre and somewhat lazy student in the formal sense, uninterested in the competitive academic striving that consumed many of his classmates, preferring instead to follow his own curiosity at his own pace, a habit of mind that would serve him well as a writer, even though it did him no particular favors in the examination halls of Eaton. Despite the relative comfort of his eaten years, Eric's family's financial situation meant that university, the traditional next step for an Eaton boy
+
+38
+00:22:48,000 --> 00:24:02,000
+was simply not affordable, at least not without another scholarship, and Eric's academic performance had not been strong enough to secure one. This left him at 18 with limited options. He could have looked for ordinary work in England. Instead, in 1922, following a path that many young men in his family's position had followed before him, Eric Blair decided to join the Indian Imperial Police, the very institution his father had spent his career adjacent to, and sailed for Burma, to a country and a
+
+39
+00:23:26,000 --> 00:24:45,000
+system that would teach him in the hardest possible way exactly what an empire actually costs the people it rules. Burma in 1922 was a colonial possession administered as part of British India, a country of extraordinary natural beauty and beneath the surface calm the British like to project of simmering resentment against foreign rule. Eric Blair arrived as a young officer cadet in the Indian Imperial Police, eventually rising to the rank of assistant district superintendent, a position of real authority that placed
+
+40
+00:24:05,000 --> 00:25:27,000
+him in charge of maintaining law and order across large stretches of territory using force when the empire's rulers judged it necessary. For 5 years from 1922 to 1927, Eric served in various postings across Burma, including Manderlay, Mulmain, and other towns whose very names carried the exotic flavor that English readers back home associated with the mysterious East. But nothing about the actual daily work was exotic. It was instead an education in the machinery of domination. Eric was required to oversee
+
+41
+00:24:45,000 --> 00:26:01,000
+floggings. He supervised a jail. He witnessed hangings. He worked within a system explicitly designed to keep a subject population obedient through the threat. And sometimes the direct application of violence, all in the service of an empire that claimed, in its official rhetoric, to be bringing civilization and progress to the people it ruled. The daily reality wore at him steadily year after year. He was expected to socialize almost exclusively with other British officials in segregated European clubs, to maintain a
+
+42
+00:25:24,000 --> 00:26:38,000
+rigid social distance from the Burmese people he governed, to treat the very idea of friendship across racial lines as something faintly scandalous. And yet Eric found himself increasingly unable to believe in the mission he'd been sent to enforce. He began to see with growing clarity that the empire he served rested not on the willing cooperation of a grateful populace, as its defenders claimed, but on fear, on the threat of the baton and the rifle, dressed up in the language of duty and civilization.
+
+43
+00:26:00,000 --> 00:27:12,000
+By age 24, still wearing the uniform of an Imperial policeman, Eric had come to a private agonizing conclusion that he could no longer be part of this system. He would later describe the feeling in an essay called Shooting an Elephant, recounting a single incident in which he was pressured by a crowd of Burmese onlookers into shooting a rampaging elephant against his own better judgment, purely to avoid looking foolish or weak in front of the people he was supposed to be ruling. The image he draws from that moment is devastating
+
+44
+00:26:36,000 --> 00:27:56,000
+in its honesty. He realized that the sahib, the white ruler, is not truly free at all, but is himself a puppet forced to perform a role to maintain an appearance of authority and decisiveness whether or not he actually feels either. He wears a mask, Orwell wrote, and his face grows to fit it. The oppressor, in other words, is also trapped by the system he enforces. The cumulative weight of these five years pressed on him steadily. He grew to despise not only the specific injustices he was required to enforce, but the entire
+
+45
+00:27:17,000 --> 00:28:29,000
+psychological architecture of colonial rule, the elaborate system of manners, clubs, and social codes designed to maintain an unbridgegable distance between the ruling British minority and the Burmese majority they governed. He later wrote that during this period he came to feel that imperialism was simply a racket, a system dressed up in noble language about civilization and progress, but functioning at bottom as a mechanism for economic extraction backed by force. This was not an abstract political
+
+46
+00:27:53,000 --> 00:29:06,000
+conclusion arrived at through reading pamphlets in a comfortable London study. It was a conclusion beaten into him by 5 years of direct daily participation in the machinery of that extraction. A conclusion he carried in his own conscience the way another man might carry a physical scar. In 1927, Eric returned to England on leave and during that visit he made the decision that would change the entire course of his life. He resigned from the Indian Imperial Police. He would not go back to Burma. He would not continue climbing
+
+47
+00:28:29,000 --> 00:29:46,000
+the ladder of colonial administration that has been laid out for him since childhood. The same ladder his father had climbed. The same ladder that promised a respectable pension and a comfortable retirement. Instead, at 24 years old, with no clear plan, no independent income, and a family bewildered by his choice, Eric Blair decided he wanted to become a writer. What followed was a period of deliberate, almost self-punishing immersion in poverty. Eric felt in a way that went beyond ordinary political
+
+48
+00:29:07,000 --> 00:30:25,000
+sympathy that he needed to atone for his years in forcing imperial power over the poor and the powerless in Burma. He began seeking out poverty directly. First in London, then in Paris, living among tramps, dishwashers, and the unemployed, taking notes the entire time, determined to understand from the inside what it actually felt like to be truly poor in the modern industrial world. In Paris, where he lived for over a year, beginning in 1928, Eric worked grueling shifts as a plunger. the French term for the lowest
+
+49
+00:29:46,000 --> 00:31:03,000
+of kitchen workers, washing dishes and scrubbing pots in the searing heat of restaurant kitchens for wages that barely covered his rent. He caught pneumonia during this period and nearly died in a Paris hospital, a brush with mortality that would recur in various forms throughout his life. He also during this period made his first attempts to sell his writing, submitting stories and essays to various publications, most of which rejected him. Year after year, the rejections piled up. Lesser spirits might have given up and returned
+
+50
+00:30:25,000 --> 00:31:45,000
+to the safety of a conventional career, and indeed his family strongly urged him to do exactly that. But Eric kept writing, kept observing, kept filling notebooks with the raw material of the life he was choosing to live. He returned to England in late 1929 and continued his self-imposed education in poverty there, dressing as a and walking the roads of England, sleeping in the governmentrun shelters called spikes that housed homeless men, picking hops in Kent alongside itinerant laborers, always watching, always taking
+
+51
+00:31:05,000 --> 00:32:24,000
+mental notes, always testing his own endurance against genuine hardship. During these years, he also began publishing small pieces under various names before settling in 1933 on the pen name that would make him famous, George Orwell. He chose George for its plainness, its Englishness, and Orwell from a river in Suffukk that he was fond of. It was in a sense the final act of self-t transformation, the moment at which Eric Blair, the awkward former policeman with an aristocratic education and a guilty
+
+52
+00:31:44,000 --> 00:33:10,000
+conscience, formerly became George Orwell, a name with no history, no class markers, no debts to pay to anyone. His first book, Down and Out in Paris and London, published in 1933, drew directly on these years of chosen poverty, and it announced, even in its rough and uneven early pros, the voice that would define his entire career, plain, direct, unscentimental, morally serious, without ever becoming preachy. It did not make him rich. Few of his early books did. But it marked the true beginning of George Orwell as a
+
+53
+00:32:27,000 --> 00:33:37,000
+writer, a man who had chosen quite deliberately to know poverty and injustice not as abstractions to be discussed at a comfortable distance, but as lived experiences that had marked his own body and mind, even as down and out in Paris and London established Orwell's reputation as a writer willing to live inside the subjects he wrote about, he continued to publish novels through the early 1930s. is including Burmese days, a bitter unflinching indictment of colonial rule drawn directly from his
+
+54
+00:33:02,000 --> 00:34:17,000
+years in the Indian imperial police and a clergyman's daughter and keep the aspedistra flying, two novels exploring respectively the suffocating conformity of English provincial life and the corrosive effects of poverty and commercial pressure on the artistic spirit. None of these books sold particularly well, and Orwell himself later expressed real dissatisfaction with them, regarding them as apprentice work, necessary steps on the way toward a mature style he had not yet fully achieved. He supported himself during
+
+55
+00:33:40,000 --> 00:34:55,000
+these years through a combination of book royalties, journalism, and for a period work as a school teacher and later as a part-time assistant in a secondhand bookshop in London. An experience he would later mind for a ry affectionate essay about the eccentric characters who frequent such establishments. In early 1936, a left-wing publisher named Victor Golans, who had already published several of Orwell's books, commissioned him to travel to the industrial north of England and produce a firsthand account
+
+56
+00:34:17,000 --> 00:35:29,000
+of the living conditions among the unemployed and the working poor during the depths of the Great Depression. Orwell spent several weeks in towns like Wigan, Sheffield, and Barnsley, staying in cheap lodging houses, descending into coal mines to observe firsthand the brutal physical toll of that labor, and interviewing families living in conditions of overcrowding and deprivation that shocked even a man who had already chosen to live among tramps in London and Paris. The resulting book, The Road to Wigan
+
+57
+00:34:53,000 --> 00:36:03,000
+Pier, published in 1937, was divided into two distinct halves that reflected two different sides of Orwell's developing political thought. The first half offered a detailed, almost documentary account of workingclass poverty in industrial England, written with the same precise, unsparing eye for physical detail that had characterized his earlier work. The second half, considerably more controversial, turned into a lengthy personal essay on socialism itself, in which Orwell argued passionately for the
+
+58
+00:35:28,000 --> 00:36:39,000
+cause of economic justice, while simultaneously delivering a scathing critique of what he saw as the priish, cranky, middleclass culture of much of the organized socialist movement in Britain at the time. a movement he accused of attracting more cranks, faddists, and armchair theorists than genuine champions of the working class. This willingness to criticize his own political allies as sharply as his political enemies scandalized his publisher, who felt compelled to add a defensive preface to the book,
+
+59
+00:36:03,000 --> 00:37:17,000
+distancing himself from some of Orwell's more provocative arguments even while publishing the book. Anyway, this pattern, a genuine, deeply felt commitment to economic justice and the dignity of ordinary working people combined with an equally genuine almost compulsive willingness to criticize the failures and hypocrisies of his own political side would recur throughout the rest of Orwell's career. It made him over time a uniquely trusted voice, precisely because readers across the political spectrum came to
+
+60
+00:36:41,000 --> 00:38:01,000
+understand that he was not simply performing loyalty to a team, but was reporting as honestly as he knew how, what he actually believed to be true, regardless of whom it might offend. It was this same year, 1936, immersed in the poverty of industrial England and increasingly committed to the socialist cause on moral rather than purely theoretical grounds, that Orwell married Lino Shaesy and settled for a brief period of relative domestic stability into a small cottage in the village of Wallington in Hertfordshire,
+
+61
+00:37:20,000 --> 00:38:34,000
+keeping goats and hens, tending a garden, and running a small village shop out of the front room, a modest, almost pastoral interlude before the Spanish Civil War would soon call him away to a much larger and more dangerous stage. Before continuing the story forward in time, it is worth pausing here in the mid 1930s to consider who George Orwell actually was as a person dayto-day, away from the grand sweep of politics and history that would soon come to dominate his work. Physically, Orwell was a tall
+
+62
+00:37:57,000 --> 00:39:14,000
+man, standing well over 6 ft, with a lean, almost gaunt frame that seemed to grow more pronounced as the years went on, and his health declined. He had a long, weathered face, deep set eyes, and a small, closely trimmed mustache that he wore for most of his adult life. His hair was dark and slightly unruly. Photographs from this era show a man who looks perpetually a little tired, a little formal, dressed in worn tweed jackets and corduroy trousers that suggested a kind of deliberate indifference to fashion, an indifference
+
+63
+00:38:35,000 --> 00:39:52,000
+that was entirely genuine. Orwell cared little for appearances and had, if anything, a slight contempt for people who fussed over such things. He had a distinctive voice, a somewhat clipped upper middleclass English accent softened by years of deliberately mixing with working people, and those who knew him described his manner as courteous, reserved, and given to sudden bursts of dry, understated humor that could catch listeners offg guard. He was not a natural public speaker and disliked large gatherings, generally
+
+64
+00:39:15,000 --> 00:40:24,000
+preferring the company of one or two close friends to a crowded room. Friends recalled him as a good listener, someone who asked careful probing questions and remembered the answers, filing away details about people's lives the way a naturalist might file away observations about birds. His health, even in these relatively younger years, was already fragile. He had suffered from respiratory problems since childhood, and the physical hardships of his years of voluntary poverty, sleeping outdoors
+
+65
+00:39:49,000 --> 00:41:02,000
+in wet clothing, going without adequate food, had almost certainly weakened his lungs further. He would go on to suffer from tuberculosis, the disease that would eventually kill him, though it had not yet been formally diagnosed during this period of his life. Even in his 30s, those who knew him remembered a persistent rattling cough that he seemed to simply accept as a permanent feature of his existence, rarely complaining about it, rarely allowing it to slow him down. Orwell had simple, almost austere daily
+
+66
+00:40:26,000 --> 00:41:44,000
+habits. He rose early and preferred to write in the mornings when his mind, he said, felt clearest. He was a devoted, if not especially skilled, gardener, and later in life he kept goats and chickens with genuine enthusiasm, finding in manual practical labor a kind of relief from the exhausting demands of intellectual work. He loved strong tea, prepared in a particular way that he cared about enough to write a short famous essay on the subject, insisting on using loose tea rather than bags, warming the pot first and never adding
+
+67
+00:41:05,000 --> 00:42:17,000
+sugar. He smoked heavily, rolling his own cigarettes from strong, cheap tobacco, a habit that certainly did his damaged lungs no favors, though in the culture of his time this connection was neither widely understood nor taken particularly seriously. Socially, Orwell was somewhat solitary by inclination, but not by circumstance. He maintained a loyal circle of literary friends and acquaintances throughout his life, including figures like the writer and critic Sirill Connelly, whom he had known since their school days together,
+
+68
+00:41:41,000 --> 00:42:58,000
+and later a wide circle of literary and political figures in London. He was in political conversation notably direct and unwilling to soften his opinions to please the company he was in. A quality that made him admired by some and exhausting to others. He hated with real intensity dishonesty can and jargon, whether he encountered it on the political left, which was in most respects his own political home, or on the political right, which he opposed on almost every point. This willingness to criticize his own political side as
+
+69
+00:42:19,000 --> 00:43:34,000
+sharply as he criticized his opponents would define much of his later writing and would earn him both devoted admirers and bitter critics among his fellow socialists. In 1936, Orwell married Eileene Osha, whom he had met the previous year at a party in London, and who had impressed him immediately with her intelligence, and her refusal to be intimidated by his sometimes brusk manner, a sharp, intelligent woman who was pursuing a graduate degree in psychology at the time they met. Those who knew the couple
+
+70
+00:42:57,000 --> 00:44:07,000
+described Eileene as Orwell's intellectual equal in nearly every respect. A woman with her own wit and her own considerable capacity for endurance, qualities that would be tested severely by the life Orwell was about to lead her into. friends recalled a marriage marked by genuine affection and shared purpose, though also by the strains that came naturally from Orwell's difficult health, modest income, and restless, often dangerous political commitments. Orwell's approach to his own craft
+
+71
+00:43:32,000 --> 00:44:39,000
+during these years was similarly disciplined and unglamorous. He treated writing as a trade to be practiced daily, rather than a mystical inspiration to be awaited. keeping regular working hours and producing a steady stream of book reviews, essays, and journalism alongside his novels in order to keep the household finances afloat, since none of his early books had sold in numbers sufficient to support him on royalties alone. He was known among editors as reliable and prompt, someone who would deliver
+
+72
+00:44:05,000 --> 00:45:16,000
+exactly the length and quality of piece he had promised on time, regardless of the modest fees such journalism typically paid. This workmanlike diligence, this refusal to regard himself as too important for the unglamorous grind of freelance journalism, would serve him well throughout a career in which financial security remained elusive until the final years of his life. He was also throughout this period an avid and dedicated reader of other writer work, reviewing books across an enormous range
+
+73
+00:44:40,000 --> 00:45:48,000
+of subjects for various newspapers and magazines, from serious political theory to popular detective fiction, and forming through this constant reading a well-developed, often sharply critical sense of what made pros effective and what made it merely fashionable. He had little patience for stylistic flourish for its own sake, and his reviews frequently criticized writers, including well- reggarded literary figures of his day, for what he considered needless obscurity or intellectual dishonesty,
+
+74
+00:45:13,000 --> 00:46:26,000
+dressed up in sophisticated language. This same critical eye, turned eventually on his own writing, is part of what accounts for the remarkable clarity and economy of his mature pro style. a style he arrived at not by natural gift alone, but through years of disciplined practice and equally disciplined self-criticism. It was into this marriage, only months old, that the defining political crisis of Orwell's generation would soon intrude, pulling both husband and wife into a conflict that would nearly cost
+
+75
+00:45:50,000 --> 00:47:07,000
+Orwell his life, and would crystallize more sharply than anything before it exactly what kind of writer and what kind of man George Orwell intended to be. In July of 1936, a group of right-wing Spanish generals led by Francisco Franco launched a military uprising against Spain's elected republican government. Within weeks, the uprising had grown into a full civil war, and that war quickly became something larger than a domestic Spanish conflict. It became in the eyes of much of the world a preview of the great
+
+76
+00:46:29,000 --> 00:47:49,000
+ideological struggle of the 20th century. Fascism against its opponents playing out on a single peninsula while the rest of Europe watched uncertain and afraid. Orwell was one of thousands of foreigners who traveled to Spain to fight for the Republican cause. But his reasons and his experience once he arrived set him apart from many of his fellow volunteers. He did not go as some did primarily out of loyalty to organized communism. And this distinction would prove enormously important. Arriving in Barcelona in
+
+77
+00:47:09,000 --> 00:48:25,000
+December of 1936, Orwell joined a militia associated with a small dissident anti-Stalinist Marxist party rather than the much larger Sovietbacked Communist forces, largely as a matter of practical circumstance rather than deep ideological commitment at the outset. That accident of which militia he happened to join would change his life. For several months, Orwell served on the relatively quiet, arrogant front, enduring the grinding boredom, the lice, the terrible cold, and the chronic shortages of food and equipment
+
+78
+00:47:47,000 --> 00:49:11,000
+that defined trench warfare in that theater. He wrote about this period with characteristic honesty in what would become one of his finest books, homage to Catalonia, describing the war not in terms of glory or heroic sacrifice, but in terms of mud, discomfort and the strange dreamlike normaly that settles over even the most dangerous circumstances once they become routine. Then on the 20th of May 1937, standing at his full height above the parapet of a trench near Wesker, against the specific advice of experienced
+
+79
+00:48:29,000 --> 00:49:45,000
+soldiers who knew better than to expose themselves that way at dawn, Orwell was shot through the throat by an enemy sniper. The bullet passed cleanly through his neck, missing his corroted artery by what doctors later told him was the barest fraction of an inch. He should, by any reasonable expectation, have died within moments. Instead, he survived, though the wound damaged his vocal cords permanently, leaving his voice with a faint permanent huskiness for the rest of his life, and left him partially unable to speak above
+
+80
+00:49:07,000 --> 00:50:21,000
+a low, strained tone for a period during his recovery. While Orwell recovered from this wound, an even darker chapter of the war was unfolding in Barcelona, one that would shape his political thinking for the rest of his life more profoundly than almost anything else he experienced. The Sovietbacked communist forces, seeking total control over the Republican side of the war, turned violently against the smaller non-communist leftist factions, including the militia Orwell had served in. His own party was declared illegal.
+
+81
+00:49:44,000 --> 00:51:03,000
+Former comrades were arrested, imprisoned, and in some cases executed, not by the fascist enemy, but by supposed allies on their own side, purged for the crime of ideological deviation. Orwell himself, weak from his throat wound, had to flee Spain secretly with Eileen, narrowly avoiding arrest, hiding in doorways and moving through the city like fugitives in the very cause they had traveled to defend. This experience taught Orwell a lesson that would define the rest of his intellectual life. That political
+
+82
+00:50:24,000 --> 00:51:37,000
+movements claiming to fight for justice and truth could become in practice just as willing to lie, to imprison, and to kill their own supporters as any fascist regime they opposed. He had gone to Spain believing broadly in the unity and moral clarity of the anti-fascist cause. He left Spain having witnessed firsthand how easily that cause could be corrupted from within by those who valued power over truth. He also noticed something that alarmed him just as much. The willingness of much of the British and
+
+83
+00:51:00,000 --> 00:52:11,000
+international press, sympathetic to the communist side, to simply report lies about what was happening in Barcelona, printing propaganda as fact, suppressing the inconvenient truth that allies were killing allies. Orwell would later say that this experience, more than any other single event in his life, taught him to understand exactly how the manipulation of language and information could destroy a shared sense of objective truth. Seeds were being planted in Spain that would not fully flower until nearly
+
+84
+00:51:35,000 --> 00:52:54,000
+a decade later in the pages of his two most famous books. Orwell returned to England in 1937, profoundly changed. His body weakened by his wound and by a resurgence of the tuberculosis that had been quietly damaging his lungs for years. His political convictions sharpened into something more skeptical, more independent, and considerably more dangerous to orthodoxies of every kind, left and right alike. The London that Orwell and Eileene returned to after fleeing Spain was a city still uncertain of its future,
+
+85
+00:52:15,000 --> 00:53:40,000
+watching with mounting dread as Europe slid through 1938 and into 1939 toward a second Great War. When that war finally arrived in September of 1939, it transformed daily existence for every person in Britain. And the Blaires, like their neighbors, adapted to a life organized around blackout curtains, ration books, and the wailing rise and fall of air raid sirens. The most dangerous period of this new existence began in September of 1940 when the German air force launched a sustained bombing campaign against London that
+
+86
+00:52:58,000 --> 00:54:13,000
+came to be known as the Blitz. For nearly 9 months, bombs fell on the city with a regularity that turned ordinary nights into occasions of genuine terror. entire streets reduced to rubble, families killed in their own homes, familiar landmarks disappearing overnight. Orwell and Eileen lived through this period in central London, and Orwell served during these same months in the Home Guard, taking his turn on fire watching duty, climbing to the rooftops of buildings to watch for incendurary bombs and help extinguish the small
+
+87
+00:53:36,000 --> 00:54:43,000
+fires they caused before they could spread into infernos capable of consuming entire blocks. Eileen, meanwhile, had taken a demanding job at the Ministry of Information. the very government department that would later provide Orwell with some of the raw material and atmosphere for the propaganda apparatus he would depict in 1984. She worked long hours in a windowless building in central London, a building whose stark fortress-like architecture Orwell would later draw upon, whether consciously or not, when imagining the
+
+88
+00:54:09,000 --> 00:55:14,000
+Ministry of Truth where his fictional protagonist Winston Smith works, rewriting history to suit the needs of the ruling party. It is one of the quieter ironies of literary history that the wife of the man who wrote the century's most famous portrait of bureaucratic propaganda spent years of her own life working inside the very kind of government information apparatus her husband would later fictionalize and condemn. The couple's domestic life during these years was defined by scarcity and
+
+89
+00:54:42,000 --> 00:55:51,000
+improvisation characteristic of wartime Britain generally. Food was rationed strictly, and Orwell, ever practical, kept chickens in whatever small outdoor space was available to supplement the family's meager egg allowance. Clothing, coal, and virtually every other commodity were rationed or difficult to obtain, and the constant threat of bombing meant that sleep itself became a kind of luxury. With many Londoners, the Blaires included spending nights in shelters or beneath makeshift protection rather than
+
+90
+00:55:16,000 --> 00:56:36,000
+in their own beds. Despite these hardships, friends who visited the couple during this period recalled a household that remained remarkably a place of warmth, conversation, and even humor. Orwell holding forth on politics and literature late into the evening with the same careful unhurried attention he brought to every subject that interested him, even as the city outside shook with the distant thud of falling bombs. In June of 1944, in the midst of these difficult years, Orwell and Eileene adopted an infant son
+
+91
+00:55:56,000 --> 00:57:03,000
+whom they named Richard Horatio Blair. The decision to adopt reflected both a long-held wish, since medical complications had made it unlikely that Eileen could conceive a child of her own, and a characteristic willingness on Orwell's part to embrace responsibility, despite the uncertainty of wartime conditions, and his own precarious health and finances. Those who knew Orwell in these years described a genuine unguarded tenderness in his relationship with his young son that surprised some who knew him primarily
+
+92
+00:56:30,000 --> 00:57:51,000
+through his often severe and unsparing public writing. He took evident delight in simple domestic routines, bathing the child, pushing him in a pram through the damaged streets of London, a small private happiness carved out of an otherwise grim and dangerous period. That same month, June of 1944, a German flying bomb struck the couple's London flat while they were away, destroying much of their home and belongings, including in a loss that particularly grieved Orwell. Most of his personal library accumulated over years
+
+93
+00:57:10,000 --> 00:58:26,000
+of careful, frugal book buying. The family relocated to a new flat, continuing the pattern of displacement and improvisation that had come to define wartime domestic life for millions of British families. It was against this backdrop of bombed streets, rationed food, a new infant son, and a wife working within the machinery of state propaganda that Orwell began in the evenings to sketch the earliest outlines of the satirical fable about farm animals that would soon become his first great popular success. The years
+
+94
+00:57:49,000 --> 00:58:58,000
+following Orwell's return from Spain were not easy ones. His tuberculosis worsened to the point that he spent much of 1938 in a sanatorium, and doctors advised him to spend the following winter in a warmer climate. A piece of advice made possible only by the generosity of a wealthy admirer of his writing, who funded a period of rest in Morocco. It was during this stay abroad that Orwell wrote his novel Coming Up for Air, a wistful, melancholy book about a middle-aged man's attempt to recapture
+
+95
+00:58:24,000 --> 00:59:40,000
+the vanished innocence of pre-war England. A subject that reflected Orwell's own growing sense that an old world was ending and a darker one approaching. That darker world arrived in September of 1939 when the Second World War began. Orwell, despite his poor health and his history of political dissent against establishment orthodoxy, was eager to contribute to the fight against fascism, a fight he had, after all, already bled for in Spain. He was rejected for regular military service on medical
+
+96
+00:59:01,000 --> 01:00:18,000
+grounds, his damaged lungs disqualifying him, a rejection that frustrated him deeply. Instead, he served in the Home Guard, England's volunteer civil defense force. And in 1941, he took a position with the BBC's Eastern Service, producing radio programming aimed at audiences in India, work that paid reasonably well, and that he found in equal measure useful and stifying. He would later say that his years at the BBC taught him a great deal about the machinery of propaganda from the inside,
+
+97
+00:59:39,000 --> 01:00:58,000
+an education that once again would feed directly into his later fiction. Throughout these years, Orwell continued to write essays and journalism at a furious pace, developing the clear, direct, unadorned pros style for which he remains famous, a style he would later describe in his essay, Politics in the English language, as essential to honest thought itself. He believed with real conviction that vague, cluttered, dishonest language was not simply bad writing, but was actively dangerous, a tool that allowed people, and especially
+
+98
+01:00:19,000 --> 01:01:33,000
+governments to obscure cruel realities behind comfortable, meaningless phrases. This belief would become one of the central themes of his most famous work. In 1943, Orwell left the BBC to become literary editor of a left-wing weekly newspaper called Tribune, a position that gave him greater freedom to write as he pleased. And it was during this period, in the evenings after his editorial work was finished, that he began writing a short satirical fable, a story about a group of farm animals who overthrow their
+
+99
+01:00:56,000 --> 01:02:15,000
+human farmer only to fall under the control of a new tyranny imposed by the pigs among their own number. That book was Animal Farm, and writing it required real courage because its central target was unmistakably the Soviet Union at the very moment when the Soviet Union was Britain's crucial wartime ally against Nazi Germany. Publishers wary of offending an ally in the middle of a desperate war rejected the manuscript repeatedly through 1944, some outright, some with painful drawn out indecision.
+
+100
+01:01:36,000 --> 01:02:51,000
+One publisher who initially seemed interested eventually declined after seeking informal advice from a government official who worried the book's timing was, as he put it, unfortunate. Orwell persisted. He believed with the same stubbornness that had carried him through years of poverty and a bullet through the throat that the book needed to be published regardless of the political inconvenience of its timing. Finally, in August of 1945, just months after the war in Europe had ended, a small publishing house agreed
+
+101
+01:02:13,000 --> 01:03:24,000
+to print Animal Farm. The timing, as it turned out, could not have been better or worse, depending on one's perspective. The wartime alliance with the Soviet Union was already curdling into the suspicion and hostility that would soon be called the Cold War, and readers were suddenly far more receptive to a biting satire of Soviet tyranny than they would have been even a year earlier. The book was an immediate and considerable success. praised for its simplicity, its wit, and the devastating
+
+102
+01:02:49,000 --> 01:03:59,000
+clarity of its central metaphor. Sentences from the book, particularly the pig's revision of the farm's founding principle to read, "All animals are equal, but some animals are more equal than others," entered common usage almost immediately, becoming one of the most quoted lines in the English language. The story itself is deceptively simple, told in the plain, almost childlike pros of a folk tale. The animals of Mana Farm, tired of their exploitation at the hands of the drunken, neglectful farmer, Mr. Jones,
+
+103
+01:03:24,000 --> 01:04:33,000
+rise up and drive him from the property, establishing a new order based on the principle that all animals are equal, and that the fruits of their labor will be shared fairly among them. The pigs, being the cleverest of the animals, naturally take on the role of organizing and directing the new farm. And two pigs in particular, Snowball and Napoleon, emerge as rival leaders with sharply different visions for the farm's future. Napoleon through cunning, intimidation, and the strategic use of a
+
+104
+01:03:59,000 --> 01:05:18,000
+group of ferocious dogs he has secretly raised and trained as his personal enforcers, eventually drives Snowball into exile and consolidates total personal power, gradually and then completely betraying every principle the revolution had originally stood for. Readers familiar with Soviet history recognize immediately and were clearly meant to recognize the parallels. Napoleon standing in for Stalin, snowball for the exiled revolutionary Trosky, the loyal, hardworking cartor boxer whose personal motto is simply, I
+
+105
+01:04:38,000 --> 01:05:46,000
+will work harder, representing the exploited and ultimately betrayed working class. work to exhaustion and then in one of the book's most quietly devastating moments, sold off to a slaughter house once he's no longer useful, while the pigs who rule the farm tell the other animals a comforting lie about his peaceful retirement. By the novel's final scene, the pigs have moved into the farmhouse, begun walking on two legs, started wearing clothes, and taken up trading with human farmers from
+
+106
+01:05:12,000 --> 01:06:22,000
+neighboring properties, until the other animals, watching through the farmhouse window, can no longer tell the difference between the pigs and the human oppressors they had originally overthrown. The book's final line captures this collapse of the revolution's original ideals with characteristic Orwellian precision. The other animals look from pig to man and from man to pig and find that it is impossible to say which is which. What made Animal Farm so effective and what has kept it relevant to readers who
+
+107
+01:05:47,000 --> 01:06:59,000
+know nothing of Soviet history is that its central argument extends well beyond any single historical revolution. The book is at its heart a study of how power corrupts even movements that begin with the most genuinely idealistic intentions, of how the language of equality and shared purpose can be quietly hollowed out and turned into a tool of domination by those clever or ruthless enough to seize control of it, and of how ordinary people, trusting and hardworking like Boxer, can be exploited and discarded by
+
+108
+01:06:24,000 --> 01:07:42,000
+leaders who have learned to speak the old language of solidarity while practicing an entirely new form of tyranny. It is a warning applicable or while clearly believed and clearly intended to any revolution, any political movement, any institution in which those who initially serve the common good can gradually almost imperceptibly come to serve only themselves. The success of Animal Farm finally brought Orwell, at 42 years old, a measure of financial security he had never previously known. But it also
+
+109
+01:07:03,000 --> 01:08:15,000
+brought profound personal grief that would color the achievement forever. In March of 1945, only months before the book's publication, Orwell's wife, Eileene, died suddenly during a routine surgical operation, an unexpected death that devastated him. He learned of the success of his book while mourning the woman who had shared and supported him through the very years of struggle and danger that had made the book possible. It was, in the truest sense of the word, a bittersweet triumph, success and loss,
+
+110
+01:07:38,000 --> 01:08:49,000
+arriving together, inseparable, the way they so often do in a life examined honestly. Orwell now turned his full attention and his hard one reputation toward a second far larger project, an idea that had been forming in his mind for years, drawing together everything he had learned in Burma about the psychology of domination, everything he had learned in Spain about the corruption of truth by power, and everything he had come to fear about the direction of the postwar world. He would soon travel to a remote
+
+111
+01:08:14,000 --> 01:09:32,000
+island in Scotland to write it in conditions of real physical hardship, racing against a disease that was, even as he worked, quietly consuming his lungs. To understand why 1984 struck such a deep and lasting chord with readers, it helps to sit for a moment with what the novel actually contains, the specific imagined world Orwell built, drawing on every hard one piece of experience his own life had given him. The novel is set in a future London, part of a vast totalitarian superstate called Oceanania,
+
+112
+01:08:53,000 --> 01:10:07,000
+perpetually at war with one or the other of two rival superstates. A war whose purpose, the reader gradually comes to understand, is not really to win territory, but simply to keep the population in a permanent state of fear and scarcity, too preoccupied with survival to question the legitimacy of the government that rules them. The country is ruled by a single party headed by a figure known as Big Brother whose face appears on posters throughout the city bearing the caption, "Big Brother is watching you." Though whether
+
+113
+01:09:30,000 --> 01:10:45,000
+Big Brother is an actual living person or simply a symbolic invention of the party's propaganda machine is left deliberately unsettlingly unclear. The novel's protagonist, Winston Smith, works at the Ministry of Truth, where his job consists of altering historical records, newspaper articles, and photographs to ensure that the official version of history always aligns perfectly with whatever the party currently claims to be true. If the party predicted a particular military outcome and events unfolded
+
+114
+01:10:07,000 --> 01:11:16,000
+differently, it is Winston's job to rewrite the original prediction so that it appears to have been correct all along. This process reflects one of the novel's central and most chilling ideas, that a government with sufficient control over information can effectively rewrite reality itself. Because if no independent record of the past survives, then the past becomes whatever those in power currently wish it to have been. Orwell had witnessed a smaller scale version of exactly this phenomenon in
+
+115
+01:10:42,000 --> 01:11:56,000
+Spain, where he had read newspaper accounts of battles that, according to his own firsthand observation, had never actually taken place, and had watched political allies erased from official histories after being purged for ideological deviation. The citizens of Oceanania live under constant government surveillance through telescreens installed in every home and public space that both broadcast propaganda and monitor the population for any sign of disloyalty. Children are encouraged to inform on
+
+116
+01:11:19,000 --> 01:12:34,000
+their own parents. A special political police force, the thought police, exists to detect and punish thought crime. the mere private thought of disloyalty to the party even before it can be expressed in any word or action. The party has also developed a new official language new speak deliberately engineered to make certain politically dangerous ideas literally impossible to formulate since a person cannot fully think a thought for which their language provides no adequate words. This idea that controlling language is a more
+
+117
+01:11:57,000 --> 01:13:09,000
+effective and more insidious form of control than mere physical coercion drew directly on Orwell's lifelong preoccupation with the relationship between clear language and honest thought. The same preoccupation that had produced his essay politics in the English language only a few years earlier. Winston Smith, despite the overwhelming apparatus array against independent thought, begins secretly to rebel. First through the private act of keeping a forbidden diary, and later through a love affair with a younger
+
+118
+01:12:33,000 --> 01:13:47,000
+party member named Julia, conducted in secret in a rented room above an antique shop that Winston believes mistakenly to be free of surveillance. The lovers eventually seek out contact with what they believe to be an underground resistance movement, only to discover in one of the novel's most devastating turns that the entire resistance network has been a trap orchestrated by the party from the beginning, designed specifically to identify and capture citizens harboring disloyal thoughts. Captured and imprisoned in the aptly
+
+119
+01:13:10,000 --> 01:14:27,000
+named Ministry of Love, Winston is subjected to prolonged torture and psychological manipulation by a party official named O'Brien, whom Winston had mistakenly believed to be a fellow secret dissident. The novel's final section describing Winston's torture and eventual complete psychological breaking remains among the most harrowing passages in 20th century fiction, culminating in the notorious room 101, where each prisoner is confronted with their own most personal individual fear used by the party as the final
+
+120
+01:13:48,000 --> 01:15:06,000
+instrument to break their will entirely. By the novel's end, Winston has been utterly transformed, purged of every trace of independent thought or private loyalty, brought finally to the point where he genuinely sincerely loves Big Brother, the very figure who has orchestrated his complete destruction as an individual human being. It is a profoundly bleak conclusion, and Orwell was criticized by some contemporary readers for offering no note of hope or resistance triumphant at the novel's close.
+
+121
+01:14:28,000 --> 01:15:44,000
+But this bleakness was, in fact, the entire point of the exercise. Orwell was not writing a prediction that he believed was certain to come true, nor was he writing a simple adventure story in which the forces of freedom ultimately prevail. He was writing a warning, deliberately unflinching in its pessimism, designed to show readers exactly how bad things could become if the erosion of truth, privacy, and independent thought were allowed to proceed unchecked in any society, under any political banner. He wanted readers
+
+122
+01:15:05,000 --> 01:16:19,000
+to feel in their bones the suffocating weight of a world in which truth itself had been made subordinate to power, precisely so that they would recognize and resist the early warning signs of such a world in their own time, whether those signs appeared on the political left or the political right. This is why 1984 has retained its power across so many different political contexts and so many decades since its publication. It was not in the end a book about any single regime or any single decade. It
+
+123
+01:15:43,000 --> 01:16:57,000
+was a book about the permanent universal temptations of unchecked power, about the fragile, precious nature of objective truth, and about the terrible things that become possible once a society loses its shared agreement that some things are simply verifiably true, regardless of what those in authority might prefer to believe. Orwell had spent his entire adult life from the police stations of Burma to the trenches of Spain to the propaganda offices of wartime London gathering the evidence for this warning.
+
+124
+01:16:19,000 --> 01:17:41,000
+1984 was where he finally set that evidence down in its most complete and most enduring form. In the spring of 1946, seeking quiet, isolation, and relief from the constant demands of literary London, Orwell moved to a remote farmhouse called Barnhill on the northern tip of the island of Jura off the western coast of Scotland. It was, by any practical measure, an impractical choice for a man in fragile health. The house had no electricity and no telephone. The nearest doctor was many miles away, across difficult terrain and
+
+125
+01:17:00,000 --> 01:18:19,000
+unreliable roads. Supplies had to be brought in by boat or over rough tracks. Orwell brought with him his young son Richard, whom he and Eileene had adopted in 1944, and for a time his sister Avil helped manage the household, along with a rotation of friends who visited to help with the physical work of farm life that Orwell, despite his weakening body, still insisted on doing himself, tending the garden, keeping animals, chopping wood. It was at Barnhill over roughly 2 years of difficult interrupted work that
+
+126
+01:17:40,000 --> 01:18:57,000
+Orwell wrote the novel that would become 1984. The writing did not come easily. He worked mostly alone in an upstairs bedroom, typing for hours at a stretch on an old typewriter, often coughing badly enough that visitors later recalled hearing him through the walls. In the summer of 1947, his health took a serious downward turn and he was diagnosed for certain now with advanced tuberculosis in both lungs. He was warned by doctors that continuing to work at the pace he was working in the damp remote conditions of
+
+127
+01:18:17,000 --> 01:19:34,000
+Jura was dangerous, possibly fatal. He continued anyway, driven by what those close to him described as an almost desperate sense that he needed to finish the book, that the ideas contained within it were too important to leave unwritten, whatever the cost to his own body. By late 1947, Orwell was seriously ill and was admitted to a hospital near Glasgow where he underwent a new and experimental treatment involving a drug called Streptoycin, one of the first effective antibiotics against tuberculosis
+
+128
+01:18:57,000 --> 01:20:11,000
+imported at considerable expense and difficulty in the difficult economic conditions of postwar Britain. The treatment produced severe allergic side effects and doctors were forced to discontinue it before it could take full effect, though it likely bought him additional time even so. He returned to Jura in the summer of 1948, against medical advice, determined to finish his novel, and work through the final months of that year in a state of declining health, sometimes writing from his bed when he was too weak to sit at a
+
+129
+01:19:33,000 --> 01:20:56,000
+desk, racing in a very real sense against his own body's failing capacity. He finished the manuscript of 1984 in December of 1948. Friends who saw him during this period described a man visibly wasted by illness, thin to the point of gauntness, his cough now a constant, exhausting presence. Yet his mind, by every account, remained as sharp and as precisely focused as it had ever been. He typed the final clean copy of the manuscript himself. a physically punishing task for a man in his condition because he did not trust
+
+130
+01:20:16,000 --> 01:21:32,000
+anyone else to follow his exact intentions for the text and because in truth there was no one readily available to do the work for him on the remote island. The novel was published in June of 1949 to immediate and enormous attention. Critics recognized at once that they were reading something extraordinary. A vision of a totalitarian future so complete, so carefully imagined down to its invented language, its perpetual surveillance, its deliberate rewriting of history and truth, that it seemed to
+
+131
+01:20:54,000 --> 01:22:10,000
+crystallize every fear the 20th century had been accumulating since the rise of fascism and Stalinism. Terms from the book, Big Brother, New Speak, Double Think, The Thought Police, entered the language almost overnight and have never really left it. Still invoked more than 70 years later whenever people wish to describe government overreach, surveillance, or the corruption of language for political purposes. But Orwell himself was by this point too ill to fully witness or enjoy the impact of his own creation.
+
+132
+01:21:32,000 --> 01:22:44,000
+Shortly before the novel's publication, he had been moved to a sanatorium in the Cotsworlds and later in the autumn of 1949 to University College Hospital in London, where doctors hoped that proximity to specialists and better facilities might yet offer some chance of recovery. He was confined to his hospital bed for the final months of his life, attempting, even from that bed, to continue working, sketching notes for future essays and books he now knew he would very likely never write. Visitors
+
+133
+01:22:08,000 --> 01:23:23,000
+during this period, including close friends and fellow writers, recalled a man who remained lucid, ry, and engaged with the world right up until the very last weeks, discussing literature and politics with the same careful, unhurried attention he had always brought to conversation, even as his body continued unmistakably to fail him. In October of 1949, in what would be one of the final significant events of his personal life, Orwell married Sonia Brownell, a young woman who had worked for a leading
+
+134
+01:22:45,000 --> 01:23:56,000
+literary magazine and who had been part of his circle of literary friends for some years. The wedding took place in his hospital room, a quiet, brief ceremony conducted with the awareness shared by everyone present that time was now measured in weeks rather than years. By January of 1950, George Orwell had been confined to his room at University College Hospital in London for several months. He had, in his more hopeful moments that autumn, spoken of plans to travel to a Swiss sanatorium in the new
+
+135
+01:23:21,000 --> 01:24:35,000
+year, where the mountaineer was thought to offer some benefit to tuberculosis patients, and friends recalled him discussing, with characteristic practicality the arrangements for the trip, even ordering fishing tackle in anticipation of recovering enough strength to enjoy the Swiss countryside. There is something quietly devastating in this detail. A dying man planning a fishing trip, refusing, even at the very end, to fully surrender the ordinary hopes of an ordinary life. On the evening of the 21st of January, 1950,
+
+136
+01:23:58,000 --> 01:25:12,000
+Orwell was resting in his hospital room. He had eaten a modest dinner, and seemed, by the account of those present, in reasonably stable spirits, all things considered. Sometime that night, alone in his room, a blood vessel in his damaged lung ruptured, causing a severe hemorrhage. He was found the following morning, having died quietly in the night at the age of 46. There were no final words recorded, no dramatic deathbed scene of the kind that biographers sometimes construct for their subjects. He had simply gone to
+
+137
+01:24:34,000 --> 01:25:53,000
+sleep and had not woken. It was in its own quiet way a peaceful end for a man whose life had contained more than its share of danger, hardship, and struggle. The news of his death spread quickly through the literary world of London and beyond, and the response reflected the depth of the impact 1984, published only 7 months earlier, had already made on the public imagination. Tributes appeared in newspapers across Britain and the United States, many written by fellow writers who had known him personally, describing a man of
+
+138
+01:25:14,000 --> 01:26:25,000
+exceptional honesty, courage, and moral seriousness. A writer who had, in the words of one contemporary, refused every comfortable lie available to him. In his final conscious days, he remained by every account remarkably composed, discussing with visitors his hopes for the Swiss Sanatorium and the future works he still intended to write. Never once, as far as any surviving account records, expressing bitterness about the shortness of the life that illness was now bringing to its close, Orwell had
+
+139
+01:25:50,000 --> 01:26:59,000
+specifically requested in the time before his death that he be buried, according to the rights of the Church of England in a country churchyard, despite the fact that he had not been a conventionally religious man for most of his adult life. Friends arranged for his burial at All Saints Churchyard in the village of Sutton Court Kourtney in Oxfordshire, a peaceful rural setting that stood in quiet contrast to the noise and urgency of the political century he had spent his career diagnosing. The funeral held
+
+140
+01:26:24,000 --> 01:27:50,000
+on the 26th of January 1950 was a modest and private affair attended by close family and a small circle of literary friends, exactly the kind of unassuming ceremony that suited the plain, unpretentious character of the man being honored. His gravestone bears a simple inscription, giving his birth name rather than his famous pen name. Here lies Eric Arthur Blair, born June 25th, 1903, died January 21st, 1950. It is a detail worth sitting with for a moment. Even in death, the private man and the public writer remained distinct.
+
+141
+01:27:07,000 --> 01:28:13,000
+The granite marker honoring Eric Blair, the ordinary man who lay beneath it, while the name George Orwell continued its separate life in the world, on the covers of books that had already begun to sell in numbers that would eventually reach into the tens of millions, in a reputation that was, even as his body was lowered into the quiet Oxford sheer earth, only beginning its long ascent. In the days and weeks following Orwell's death, tributes arrive from figures across the literary and political
+
+142
+01:27:40,000 --> 01:28:53,000
+landscape of the midentth century, and reading them together offers a revealing portrait of how thoroughly Orwell had come to be respected, even by those who had during his lifetime disagreed with him. Aldis Huxley, his former French teacher at Eaton and by then the celebrated author of his own great dystopian novel, Brave New World, wrote to Orwell only weeks before his death, having just read 1984. In a long thoughtful letter, Huxley praised the book's power while gently suggesting that his own vision of the
+
+143
+01:28:17,000 --> 01:29:26,000
+future, one in which populations are controlled not through pain and terror, but through pleasure, comfort, and engineered contentment, might ultimately prove the more accurate prediction of how advanced societies would come to be controlled. This exchange between the two former schoolmates, one imagining a future secured through the whip, the other through the carefully engineered smile, would go on to occupy critics and readers for generations, with each subsequent decade finding new evidence
+
+144
+01:28:51,000 --> 01:30:02,000
+that both men had in their own ways seen something true and lasting about the mechanisms of social control. TS Elliot, the great poet, who was also in his capacity as an editor at the publishing house Faber and Faber, among those who had rejected the manuscript of Animal Farm in 1944, offered his own considered reflections on Orwell after his death, acknowledging the book's power, even while defending on narrower literary grounds the reasoning behind his earlier rejection. It is one of the small ironies of
+
+145
+01:29:28,000 --> 01:30:38,000
+literary history that one of the century's most celebrated poets initially failed to recognize the significance of a manuscript that would go on to become one of the most widely read books ever published in the English language. A reminder that even the most sophisticated literary judgment can be blind to a work's ultimate importance when that work does not fit comfortable expectations. Arthur Kursler, the Hungarian British writer and former communist whose own novel Darkness at Noon, had explored
+
+146
+01:30:02,000 --> 01:31:11,000
+similar themes of totalitarian betrayal from the perspective of a Soviet show trial had become one of Orwell's closest friends and intellectual companions in the final years of his life. the two men sharing a hard one, often painful understanding of how revolutionary movements could curdle into machinery of terror. Kesler's tribute to his friend after his death emphasized above all Orwell's rare and precious quality of intellectual honesty, his willingness to follow evidence and argument wherever it
+
+147
+01:30:37,000 --> 01:31:46,000
+led, regardless of whether the conclusion was comfortable for his own political allies, even those who had clashed with Orwell during his lifetime, including various critics on the political left, who felt he had given aid and comfort to antisocialist forces through his critiques of Soviet communism found themselves in the years following his death gradually coming to acknowledge the depth and consistency of his underlying commitment to genuine economic justice and human dignity. The novelist and essaist V Pritchette
+
+148
+01:31:12,000 --> 01:32:21,000
+reviewing Orwell's collected work not long after his death famously described him as the wintry conscience of a generation. A phrase that has been quoted countless times since, capturing something essential about a writer who refused to offer easy comfort, who insisted on describing the world as he had actually observed it to be, however uncomfortable that description might prove for readers of any political persuasion. The years immediately following Orwell's death saw his reputation grow at a pace that would
+
+149
+01:31:46,000 --> 01:33:01,000
+likely have astonished the modest, self-doubting man himself. 1984 continued to sell in everinccreasing numbers throughout the 1950s as the cold war between the Western democracies and the Soviet block deepened. And as readers on both sides of that divide found in Orwell's novel a language, a vocabulary for describing the anxieties of their age. In the United States, the book became required reading in schools and a fixture of political discourse, invoked constantly by critics of Soviet communism as a
+
+150
+01:32:24,000 --> 01:33:41,000
+devastatingly accurate portrait of totalitarian control. It is worth noting, and Orwell would likely have insisted on this point himself, that the book was never intended as a simple anti-communist tract. Orwell was a committed democratic socialist his entire adult life. And his warning in 1984 was aimed not at any single political system, but at the broader, more universal danger of unchecked power, wherever it might arise, whatever flag it happened to fly. He worried as much about the erosion of
+
+151
+01:33:02,000 --> 01:34:10,000
+truth and freedom in nominally democratic societies as he did about the more obvious tyrannies of Stalin's Soviet Union. This nuance was sometimes lost in the decades that followed, as both the political left and the political right in various countries claimed Orwell as their own, each side selectively quoting the parts of his work that suited their arguments while ignoring the parts that did not. Orwell's own political self-description remained remarkably consistent throughout his adult life, even as the
+
+152
+01:33:36,000 --> 01:34:50,000
+world around him tried repeatedly to claim him for one camp or another. He described himself in one of his clearest personal statements on the subject as a democratic socialist. Someone who believed deeply in economic equality, in the nationalization of major industries, in the dignity and rights of working people, but who was equally and permanently opposed to any system, whatever its stated ideals that achieved its goals through the suppression of free speech, free thought, and honest debate. He
+
+153
+01:34:13,000 --> 01:35:25,000
+considered this combination, socialist economics paired with genuine political liberty, entirely coherent and entirely necessary. And he grew frustrated, sometimes to the point of real anger with fellow leftists who seemed willing to excuse the brutal suppression of disscent in the Soviet Union simply because that country described itself as socialist. This insistence on holding his own political tradition to the same honest standard he applied to its opponents is in many ways the single most consistent
+
+154
+01:34:49,000 --> 01:36:06,000
+thread running through his entire body of work. From his early experiences with poverty through his disillusionment in Spain to his final warning in 1984. Conservative commentators embraced Animal Farm in 1984 as anti-communist classics, sometimes without acknowledging Orwell's equally fierce criticism of capitalism's own injustices and his lifelong commitment to socialist ideals. Meanwhile, some on the political left grew uncomfortable with how thoroughly Orwell's work had become associated with anti-communism,
+
+155
+01:35:28,000 --> 01:36:42,000
+occasionally downplaying his contribution or questioning his socialist credentials, particularly after theostumous revelation decades later that Orwell had near the end of his life provided a list of writers and public figures he suspected of communist sympathies to a British government office, a private act intended to warn against unreliable propagandists rather than to persecute anyone, but one that has remained a source of genuine debate and discomfort among his admirers and biographers ever since. Any honest
+
+156
+01:36:05,000 --> 01:37:19,000
+accounting of Orwell's legacy must include this complicated chapter alongside his more celebrated achievements. A reminder that even the writer most associated with intellectual honesty was in the end a fallible human being operating within the anxious suspicious atmosphere of the early cold war. What cannot be disputed, whatever one's view of these particular controversies, is the sheer scale of Orwell's influence on the language and imagination of the modern world. The adjective Orwellian entered common usage
+
+157
+01:36:41,000 --> 01:37:51,000
+within a decade of his death and remains more than 70 years later one of the most frequently invoked descriptors in political journalism. applied to government surveillance programs, to propaganda campaigns, to the manipulation of statistics and language by those in power, to any situation in which truth itself appears to be under deliberate assault. Few writers in the history of the English language have had their own name transformed so thoroughly into a common adjective used by millions of people who
+
+158
+01:37:16,000 --> 01:38:33,000
+may never have read a single page of his actual work. The specific vocabulary Orwell invented for 1984 has proven equally durable. Big Brother, originally the name of the novel's allseeing, possibly fictional dictator, is now used constantly and casually to describe any system of pervasive government or corporate surveillance. So much so that it has lent its name to television programs and cultural phenomena that Orwell himself, one imagines, would have found darkly ironic given the source of the phrase.
+
+159
+01:37:55,000 --> 01:39:15,000
+Newspeak, the novel's invented language designed to make certain politically dangerous thoughts literally impossible to express, is now the standard term for political language deliberately designed to obscure or distort meaning. Double think, the practice of simultaneously holding two contradictory beliefs and accepting both, has become an essential term in psychology and political analysis alike. Thought crime, memory hole, unperson, room 101. Each of these terms, invented for a single novel published in 1949, has
+
+160
+01:38:35,000 --> 01:39:53,000
+escaped the boundaries of that book entirely and taken up permanent residence in the everyday language of English speakers around the world. A linguistic legacy achieved by remarkably few works of fiction in any era. Beyond language, Orwell's influence can be traced through the work of countless writers, journalists, and political thinkers who followed him. His insistence on clear, honest, unpretentious pros, articulated most directly in his essay, Politics and the English Language, remains a foundational
+
+161
+01:39:13,000 --> 01:40:26,000
+text for journalism schools and writing programs around the world. its central argument that clear language and clear thought are inseparable and that vague or dishonest language is very often a tool used to disguise dishonest or cruel intentions, having lost none of its force in the decades since it was written. Writers as varied as the American journalist and essaist have cited Orwell as a formative influence on their own commitment to plain direct pros in service of difficult truths. Human rights organizations, press
+
+162
+01:39:50,000 --> 01:41:06,000
+freedom advocates, and whistleblowers have repeatedly invoked Orwell's name and his warnings about surveillance and the corruption of truth, particularly in the years following revelations about government monitoring of private communications in the early 21st century when sales of 1984 surged dramatically as readers sought out a 70-year-old novel that suddenly felt to many of unsettlingly current. Orwell's other major works have found their own smaller but significant legacies. Homage to Catalonia, his
+
+163
+01:40:28,000 --> 01:41:43,000
+memoir of the Spanish Civil War, is now widely regarded as one of the finest works of war repage ever written in English. valued not only for its historical account of a complicated and often misunderstood conflict, but for its unflinching honesty about the moral compromises and betrayals that occur even within causes one believes to be just. His essays ranging across subjects as varied as the preparation of a proper cup of tea, the ethics of capital punishment, the experience of poverty, and the responsibilities of writers in a
+
+164
+01:41:05,000 --> 01:42:17,000
+political age continue to be anthologized, studied, and admired for their combination of intellectual rigor and plain spoken accessibility. A combination that remains surprisingly rare in political and literary writing even today. In the world beyond literature, Orwell's name and image appear in institutions and honors around the world. The Orwell Prize established in Britain is awarded annually for political writing and journalism that exemplifies the clarity and courage Orwell himself championed
+
+165
+01:41:42,000 --> 01:42:59,000
+and it remains one of the most prestigious honors in British political writing. Statues and plaques mark locations associated with his life, including a statue outside the headquarters of the BBC in London, an institution he had complicated feelings about during his own lifetime, inscribed with a quotation from his work about the importance of telling people what they do not want to hear. His work has been translated into dozens of languages and 1984 in particular has held a special often dangerous significance in countries
+
+166
+01:42:20,000 --> 01:43:35,000
+governed by the very kind of authoritarian systems it depicts. The novel was banned for decades in the Soviet Union and across much of the Eastern block precisely because its portrait of a state that controls thought through surveillance and the manipulation of truth struck uncomfortably close to home for the governments of those countries. Dissident readers in Poland, Czechoslovakia, and elsewhere behind the Iron Curtain, sought out smuggled or clandestinely printed copies of the book, recognizing in its pages a
+
+167
+01:42:57,000 --> 01:44:05,000
+description of their own daily reality, rendered with an accuracy that felt almost impossible for a foreign writer who'd never lived under such a system to have achieved. This underground readership risking genuine punishment simply for possessing the book represents perhaps the most powerful possible testament to the accuracy and importance of what Orwell had written. A testament delivered not by literary critics in comfortable university offices, but by ordinary readers willing to take real personal risks for the
+
+168
+01:43:31,000 --> 01:44:46,000
+chance to read a novel that told them the truth about their own lives. Schools continue to teach animal farm and 1984 to new generations of students around the world, often as their first serious introduction to the concepts of totalitarianism, propaganda, and the fragile nature of political freedom. a testament to how effectively Orwell managed to translate complicated historical and political ideas into narratives simple and vivid enough for a young reader to absorb and remember for the rest of their life.
+
+169
+01:44:09,000 --> 01:45:24,000
+Perhaps the most meaningful measure of Orwell's legacy, however, is not found in prizes or statues or dictionary entries, but in the countless ordinary moments in newsrooms and classrooms and courtrooms and legislatures around the world, when someone reaches for the word Orwellian to describe some new instance of official deception, some new expansion of surveillance, some new piece of language designed to make an ugly reality. ity sound acceptable. In those moments, whether or not the person using the word has ever read a
+
+170
+01:44:46,000 --> 01:45:55,000
+page of Orwell's actual writing, the essential argument of his life's work is being carried forward. that truth matters, that language shapes thought, that power unchecked by honesty will always tend toward cruelty, and that ordinary people, armed with clear eyes and clear language, retain the capacity to see through the lies told to them by those who would prefer, they did not look too closely. This was the argument Orwell made with his own body in Burma and in Paris and on the roads of England
+
+171
+01:45:21,000 --> 01:46:32,000
+and in the trenches outside Wesca and finally in that cold farmhouse on the island of Jura, racing against his own failing lungs to finish the book that would carry his warning forward into a future he would not live to see. The decades since his death have provided a steady stream of moments in which Orwell's warnings have seemed to leap directly off the page and into the headlines. In the 1970s, revelations about government wiretapping and domestic surveillance programs in the United States prompted widespread
+
+172
+01:45:56,000 --> 01:47:06,000
+invocations of big brother in the press. In the 1980s, the arrival of the actual calendar, year 1984, produced a wave of renewed interest in the novel, with commentators around the world debating, often at great length, exactly how much of Orwell's imagined future had or had not come to pass. a debate that missed in its literal focus on the specific year. Orwell's larger point that the dangers he described were not tied to any particular date, but were permanent features of the relationship between
+
+173
+01:46:31,000 --> 01:47:46,000
+power and truth. In the early 21st century, following the widespread public revelation of extensive government surveillance of digital communications, sales of 1984 spiked dramatically in multiple countries. With the book returning to bestseller lists more than 60 years after its original publication, an almost unprecedented feat for a work of literary fiction, and a powerful testament to how directly its central concerns continued to speak to contemporary anxieties about privacy, truth, and the power of large
+
+174
+01:47:09,000 --> 01:48:24,000
+institutions, whether governmental or commercial, to monitor and shape the lives of ordinary citizens. s the rise of the internet and social media has provided still newer occasions for readers to reach for Orwell's vocabulary, the manipulation of information through coordinated disinformation campaigns, the tracking of individual behavior by vast commercial platforms, the increasing difficulty many people report in distinguishing verified fact from convenient fiction in public discourse. All of these contemporary phenomena have
+
+175
+01:47:46,000 --> 01:49:04,000
+been described again and again using the specific terms Orwell coined more than 70 years earlier. Some scholars and critics have argued that this constant almost reflexive invocation of Orwell risks diluting the specific meaning of his warnings, turning Orwellian into a vague allpurpose insult applied to any government policy or corporate practice. a speaker happens to dislike regardless of whether it bears any genuine resemblance to the totalitarian machinery Orwell actually described. This is in its own way a kind of
+
+176
+01:48:26,000 --> 01:49:45,000
+backhanded tribute to the power of his original vision. So thoroughly did he manage to describe fundamental patterns of power and deception that his language remains available, tempting, and useful across an almost unlimited range of contemporary situations, some of which fit his original warning closely, and others of which fit it only loosely, if at all. Let us return for a moment to where this story began. Imagine a boy who never completed a single year at university. Who spent 5 years enforcing the very
+
+177
+01:49:05,000 --> 01:50:15,000
+system of colonial power he came to despise. Who chose poverty when comfort was available to him. Who was shot through the throat and lived. Who wrote two of the most widely read books in human history while lying quite literally in a hospital bed as his own lungs failed him. We asked at the outset how a person becomes this bundle of contradictions. Perhaps the answer gathered slowly across the whole arc of his life is simpler than it first appears. George Orwell became who he was by consistently
+
+178
+01:49:40,000 --> 01:50:48,000
+choosing discomfort over convenience. Whenever the two came into conflict with his search for the truth of a situation, he could have remained a colonial policeman in Burma, respected and secure. He chose instead to live among the poorest people of Paris and London, scrubbing dishes for a wage that barely fed him, because he believed that understanding poverty required living it rather than observing it from a comfortable distance. He could have avoided Spain altogether, as many English writers who supported the
+
+179
+01:50:14,000 --> 01:51:25,000
+Republican cause in principle chose to do, content to write supportive essays from the safety of London. He chose instead to stand in a trench near Heska and very nearly died there because he believed that fighting fascism required more than words. He could have softened his portrait of Soviet communism in Animal Farm or delayed its publication until the political climate was friendlier, as more than one publisher urged him to do. He chose instead to publish the truth as he had witnessed it, regardless of the diplomatic
+
+180
+01:50:49,000 --> 01:52:06,000
+inconvenience of its timing. And in the final months of his life, desperately ill, he could have rested, could have allowed his illness to take its natural course without the added strain of finishing a difficult manuscript. He chose instead to type the final pages of 1984 himself from what was very nearly his own deathbed because he believed the warning contained within those pages was too important to leave unfinished. There is a quiet essential lesson buried within this pattern of choices, one that has nothing to do with
+
+181
+01:51:28,000 --> 01:52:45,000
+politics in any narrow sense and everything to do with the kind of character a person can choose gradually and cumulatively to build across the span of an ordinary human life. Orwell was not, by most accounts, an unusually brilliant man in the way that word is sometimes used, not a genius in the mold of the great scientists or mathematicians, whose insights arrive in flashes of singular inspiration. What set him apart instead was a stubborn, almost bodily commitment to honesty, a refusal to let comfort,
+
+182
+01:52:06,000 --> 01:53:21,000
+loyalty, fear, or fashion talk him into describing the world as anything other than what he had personally, carefully, patiently observed it to be. This is a quality available, at least in principle, to anyone willing to cultivate it, which may be part of why his example has continued to resonate so widely across so many different countries and contexts in the decades since his death. His most essential idea, if one had to distill an entire life's work into a single sentence, might be this, that the ability to say 2
+
+183
+01:52:44,000 --> 01:54:03,000
++ 2 equals 4, even when powerful people insist otherwise, is the foundation on which every other freedom ultimately depends. He wrote near the climax of 1984 that freedom is the freedom to say that 2 + 2 make four and that if that is granted all else follows. It is a deceptively simple formulation and it captures as well as anything he ever wrote the entire arc of the life we've traced tonight. A boy born into an empire built on convenient lies about its own benevolence. A young man who came to see through those lies from the
+
+184
+01:53:24,000 --> 01:54:43,000
+inside. A writer who spent the rest of his days refining, testing, and ultimately staking his life on the conviction that clear sight and honest language remain the most essential tools any person possesses against the various forms of power that would prefer we simply accept what we are told. He showed us across the full span of his 46 years what it looks like when a person refuses to look away from uncomfortable truths. Whether those truths concern the cruelty of empire, the corruption of revolution, or the
+
+185
+01:54:03,000 --> 01:55:18,000
+fragile, precious nature of a shared, honestly examined reality. He showed us that such a life is rarely comfortable and is sometimes short, but that it leaves behind something durable, a body of work that continues more than 70 years after his death, to help ordinary people recognize the earliest warning signs of the very dangers he spent his life trying to describe. Somewhere in the quiet Oxfordshire churchyard of Sutton Courtney, beneath a simple stone bearing the name Eric Arthur Blair, rests the private man who lived this
+
+186
+01:54:40,000 --> 01:55:56,000
+remarkable, difficult, honest life. and somewhere else in the continued life of his books in the persistence of words like Orwellian and Big Brother and double think in the everyday language of people around the world who have never read a page of his writing. The public figure he created, George Orwell, continues to stand quiet watch, a plain, unadorned voice reminding each new generation of readers of a simple, enduring truth. That the ability to see clearly and to say plainly what one sees remains one of the most valuable and
+
+187
+01:55:19,000 --> 01:56:30,000
+most fragile gifts any person can possess. It is a peaceful thought to close on the image of a tired man finally allowed to rest. His work complete, his warning delivered as clearly and as honestly as he knew how to deliver it. He asked for very little in the way of glory during his own lifetime, and expected, if anything, considerably less recognition than the world eventually granted him. He would likely have been quietly astonished and perhaps a little uncomfortable to know how thoroughly his name and his words
+
+188
+01:55:55,000 --> 01:57:09,000
+have entered the permanent vocabulary of the modern world. Thank you for spending this quiet time with the life of George Orwell, a man who taught us that honesty, however uncomfortable, remains one of the gentlest gifts we can offer one another. If this story kept you company tonight, consider staying close for the next one, whenever you are ready to listen again. There is no rush. There is one more small detail worth carrying with you as you drift towards sleep. A detail that captures in miniature the particular
+
+189
+01:56:31,000 --> 01:57:46,000
+kind of hope Orwell allowed himself even in his darkest writing. In the appendix he attached to 1984, a technical almost academic essay on the structure of newspeak, Orwell wrote about that invented language entirely in the past tense, describing it as a historical curiosity that had once existed and had since been abandoned. Scholars have long debated the significance of this small grammatical choice, but many have concluded that it was deliberate, a quiet, easily overlooked signal buried in the driest
+
+190
+01:57:09,000 --> 01:58:27,000
+part of the book, suggesting that the totalitarian system Winston Smith could not escape, had not, after all lasted forever, that some later generation, writing calmly in the past tense about new speak, the way a modern historian might write about an extinct language had eventually found its way back to freedom and to truth. Orwell never explained this choice directly, and he died before anyone could ask him about it in a formal interview, but it stands now as a small, quiet act of hope, tucked into the corner of an otherwise
+
+191
+01:57:48,000 --> 01:58:59,000
+unflinchingly bleak book, written by a man who had seen across the whole of his difficult life more cruelty and more deception than most people encounter in several lifetimes, and who nonetheless seemed to believe in some careful guarded way that such systems, however powerful they might appear in any given moment, were not necessarily permanent. That is perhaps the gentlest way to end this story. Not with the image of Winston Smith broken and defeated in the final pages of the novel, but with the
+
+192
+01:58:23,000 --> 01:59:47,000
+quiet suggestion tucked into an appendix that even the darkest system humanity might build for itself is still in the end a temporary thing, a chapter in a longer history rather than the final word. Orwell spent his life insisting that the truth mattered, that clear language mattered, that ordinary people retain even under the heaviest pressure, some capacity to see clearly and to remember accurately. Let that be the thought that settles over you now, quiet and steady, as this particular story comes to its own close.
+
+193
+01:59:05,000 --> 01:59:26,000
+Rest well now. Let the details settle quietly into the dark, the way they always do. Until next time, good night.
