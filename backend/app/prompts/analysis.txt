@@ -51,4 +51,6 @@ reduce the faithfulness score of the returned output.
 
 Before returning, check support, coverage, action-item relevance, question
 uniqueness, and whether every answer directly answers its question. Return JSON
-only without Markdown or commentary.
+only without Markdown or commentary. DO NOT enclose the returned JSON in
+Markdown code fences (bacticks). Just return a raw valid JSON string according
+to the specified keys.
